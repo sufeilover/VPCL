@@ -2,620 +2,620 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 84,
-      "sha256": "9ede0d7e8820e6199d1eeb029e228e2460997c70ae617df92517e199fcd30900",
+      "bytes": 162,
+      "sha256": "0f18c74e2d715e5f510fc0e6cdceb9032c256f270d03c1b975f46f15b1b58d42",
       "role": "release documentation or portable tooling"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ScoringSystem.cpp",
-      "bytes": 44479,
-      "sha256": "e421c4710b9bd9d39567535241d56c43f9a4ff8cf0151475b887ab349d1f898c",
+      "bytes": 43304,
+      "sha256": "e5af2f48ca25ed6a73d09c408c177c4532883ef737d67001873584edd9ab33a6",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ITyreModel.h",
-      "bytes": 648,
-      "sha256": "4e83d9bbeecaa54e2d6e62bfc88e85c3f62ade560119f2a87b7dd0df21f006cc",
+      "bytes": 609,
+      "sha256": "082cfe1d70458907e3e655a065ca8d0d4417fade71c6a39dd8fca16026f94f58",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ITorqueGenerator.h",
-      "bytes": 164,
-      "sha256": "c9e7d3158ee063b49122509a31377a811a00e537b2c287e84265f3ccfde5d086",
+      "bytes": 152,
+      "sha256": "175c9aaff786499b13e8f6cf6e828de0931590f8cdd9888a4eb0946fedb6af2d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ISuspension.h",
-      "bytes": 1341,
-      "sha256": "cc66aa01a37b9b0490fb7a12664b5b517f5e54450169893fb5297803d955e965",
+      "bytes": 1293,
+      "sha256": "2e52f81b5683d927f0f237fe6ec7c39e708dc77438ac0c3d25722d487b4ce27f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ICoastGenerator.h",
-      "bytes": 162,
-      "sha256": "eaf2ac3b3765569722f340ce3f5f2d5212fa11400b404758faa038c4f6cac3e3",
+      "bytes": 150,
+      "sha256": "27f45dd26a6365368adacf05e3168f8e18c71f715575c89e3c54296c3969d3fb",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ICarControlsProvider.h",
-      "bytes": 631,
-      "sha256": "b5a9ad6176b067a9517d9ad31bebf55558ffe0440133baaadf7fb05a20d446c3",
+      "bytes": 600,
+      "sha256": "89a6caf1f808676c9f8ec2f2d30346d3584d0233e680197bb420c3e1a4e25e9f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ICarAudioRenderer.h",
-      "bytes": 159,
-      "sha256": "d90e0d0306df90ac05961e7ece06d19caaeb8ac32221449775920df284e8ec7d",
+      "bytes": 147,
+      "sha256": "aa96710971afe3e9ccbdf16061b42f223e5878e1487c153df2a05cb1df47d213",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ScoringSystem.h",
-      "bytes": 4208,
-      "sha256": "7717889e1f2762a5bf9c1983ad08fa5e68be705dde91a686302122204c0a1649",
+      "bytes": 4079,
+      "sha256": "c5c5a3f20365748a316e6e3cb38c1ecc3b702d2de0e0f15878c43b24268aff23",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/HeaveSpring.h",
-      "bytes": 717,
-      "sha256": "3d3051f23455ca5ab7dc540ed22bbc5f5545a0828550ed7ee2871e78a37e8697",
+      "bytes": 679,
+      "sha256": "6eb1b71b1f85c675e7d28fbde27e91524904870b3983cd7dd4debba8e4ea6d3c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/GearChanger.h",
-      "bytes": 342,
-      "sha256": "b8265c8c1cf45ae4fc52b40618ac5eb1528ed05c6ff5e0cdb2c3c30a9f902cae",
+      "bytes": 320,
+      "sha256": "8971c9ffe0d0eb819c622cb21024086c2bb96f1dd9f73566b08625b4ed07c672",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/GearChanger.cpp",
-      "bytes": 752,
-      "sha256": "360f7a768017c4e44d3e9425e61387da859f82a03e10bd89e42b450408d5517c",
+      "bytes": 710,
+      "sha256": "79c11f61464f38014406528e01904f5137d37ba07134670c7f9f0d4901a77f44",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Engine.h",
-      "bytes": 2740,
-      "sha256": "0818a148de7bf6cbe278ce4a3e969ce8da87ab94a8ebf7852e8df1ab27a2b213",
+      "bytes": 2622,
+      "sha256": "6a06b3a48548ff7d244e21c7928a0b305167549b504ef0fddc4a94cb23bf6417",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Engine.cpp",
-      "bytes": 10636,
-      "sha256": "fb771b140c471af9c7fca00dc22b8aab12f4778c490aaf7248d2cdeb143c5a02",
+      "bytes": 10220,
+      "sha256": "4970a3b13718b1b18dace5612bd68f944f52b830da6344024d9e98bb4eefc234",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/DynamicController.h",
-      "bytes": 1759,
-      "sha256": "26d235202c95ad6365bc14907a7d3073b27d7c15de3ca6aa3fde2d8cdaeb129a",
+      "bytes": 1677,
+      "sha256": "f2768b7116adae16d15ce0eb566f3889011751481cc20e567daeba6243a412db",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/DynamicController.cpp",
-      "bytes": 8297,
-      "sha256": "302c97672ff0c1d9bd70804f231153dc0c46c9c4e13b4190cc05448ad2efb153",
+      "bytes": 8021,
+      "sha256": "6973a76b36b1eeab6222dfc63ec905d7c03ea44fd5f607c3f2e261ff055eb94f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Drivetrain.h",
-      "bytes": 3443,
-      "sha256": "558380e0ab40d81e78c0585a38f4e117e6e8279f4af73bc56e17189765c5b281",
+      "bytes": 3293,
+      "sha256": "9074fcb4237984119071cc850745a974747bfb028b0fd76e0b06e9bb6fd8f598",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/HeaveSpring.cpp",
-      "bytes": 4902,
-      "sha256": "5b2f4a514ff8c8747038ae95ea7e71159991c4ac4201a440b36eaefd439548df",
+      "bytes": 4751,
+      "sha256": "c7ec753a14c9e7ab23465c5c74918962dcb0e079cc58b823c2775d6e1ce425ec",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SetupManager.cpp",
-      "bytes": 13090,
-      "sha256": "eb6c286d435771addd24fe605f9438673bad5872ba6b6fb75f90eae50a954665",
+      "bytes": 12646,
+      "sha256": "0a55106bc45f080e5e50ddf8a530e7b09d09934ed80288b060a0ef291339fe7a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SetupManager.h",
-      "bytes": 2583,
-      "sha256": "962c2f42076906403ff085c53c599ce5fcf1fe47a423f99a4fecb4a3e088fff6",
+      "bytes": 2491,
+      "sha256": "032ed7aa3d49840441e41a1aab5a2dce9093fc7b8c9a0400c72859fdbd5bb46a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SteeringSystem.cpp",
-      "bytes": 447,
-      "sha256": "ab0cba30f1872cfe898f6e722cfe342c54f26fab674b7e1bd9b9d214eee470c7",
+      "bytes": 421,
+      "sha256": "5da5036d628d725491c12b7e9dcf18248792a307b77bc7e709bc74abe9f559d9",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreCompound.h",
-      "bytes": 2084,
-      "sha256": "a820ff35e1b6af276653e6d79398e7b634fa5fc0bf7afa9daf1088ca6e3b9237",
+      "bytes": 1991,
+      "sha256": "48bdc41e60f576c08f2629bb7b661809ed04e737f7090bf52b662f866ec34cba",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Tyre.h",
-      "bytes": 2941,
-      "sha256": "c649d1779a5c5c15f984d0c7fc4caa22625f77a78066d0441d23ccaa1d87659b",
+      "bytes": 2832,
+      "sha256": "6e49a43c467db661132b8a111d33860d4ec25903cb9a0941b5f5c4cb31ae61ab",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Tyre.cpp",
-      "bytes": 31911,
-      "sha256": "8f5dab3d238c1978dd3dc4b1484440f647d7041156ab8a6439ecbe3f0b5597da",
+      "bytes": 30862,
+      "sha256": "f32205cac80cd8113d8e8144acd26dbd28ec9a85f099eea60c55ee72706e5919",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Turbo.h",
-      "bytes": 550,
-      "sha256": "fefedef600604f6664cc91908cc9afc9c3af79109d6f942e5e117542245e5f26",
+      "bytes": 515,
+      "sha256": "fbabc2d6d6ee1a1fba9140880a77a07c6d8e70727e94ebf5d4734b10ce41a189",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Turbo.cpp",
-      "bytes": 1020,
-      "sha256": "746e9bfa97c0beff734c43af30395895fa64062d23faa6721753338abf3637ac",
+      "bytes": 960,
+      "sha256": "51ceb914d745667dbe31ac9027d38ce0069bbe19ff12674ad020194cc57c59e2",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ThermalObject.h",
-      "bytes": 431,
-      "sha256": "5bcce75435156442f027083b0b133b6864b34ebd0adc61c988a72bd300af71a4",
+      "bytes": 406,
+      "sha256": "ee8a3013c7dd4b8b4c98a36eef026fdf1df61d791f75e4e8fddc2aab7432a21b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/ThermalObject.cpp",
-      "bytes": 602,
-      "sha256": "edb2d8f32326f1c8894ea2aae1b76ed86e04d44c264c6cc29df7a9c7e0c3df35",
+      "bytes": 572,
+      "sha256": "cb82f87b27ad13217ff526ec3c716cdc5f5105ba142aeb40ad9ca1abb8f17a3a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionStrut.h",
-      "bytes": 1791,
-      "sha256": "c93fb5036b587e83d14be3d380bd3f4fadbe07a314680a40b844fd6db0cc021a",
+      "bytes": 1724,
+      "sha256": "d7882bf6f9d421c57bac9d1b403631b8cefd86952339f2a457ea85d42e6ef2a0",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionStrut.cpp",
-      "bytes": 12900,
-      "sha256": "cf79862d5c9bfd2ebad7d34e83d5450fe7e33a126f5d701393fb52f9f7ac053a",
+      "bytes": 12464,
+      "sha256": "ee369e06da850f6e5d31622122e0b9c388a5f77c0ba309f4093e8a0b6ab57adc",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionML.h",
-      "bytes": 1599,
-      "sha256": "925aef1caafd75878222b68bf148bd523af35021e2052369ee5c46c08091d764",
+      "bytes": 1540,
+      "sha256": "2027e770f3661b022ea60fb7833f1bae8d429f04bd1d26848a18d4c42d04b3a7",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionML.cpp",
-      "bytes": 6631,
-      "sha256": "36bbcafcbcad92185ef34ba16d7089eadd4dbb9cee14d5cfea828cf2370c196c",
+      "bytes": 6395,
+      "sha256": "4116c99cbc4576b310448b15066aa105f0179dad431882a52b5c184cff189948",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionDW.h",
-      "bytes": 2186,
-      "sha256": "074dff8747c9f0ecfcbc405429b91349390925a234eb0d62222097378c9bce16",
+      "bytes": 2110,
+      "sha256": "16e920fc42a804022c8ac8af80e3d5853c55a6af4cf9444255a5b5d3c188dcb0",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionDW.cpp",
-      "bytes": 11409,
-      "sha256": "1ae87c725aadb647acf063b9c02dc7cd7e052427647a6dc208bc579e50595080",
+      "bytes": 11028,
+      "sha256": "a35515e8540f696b1796f06710dd540312a104c69ec02c3c85dcc34ee2723c8c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionBase.h",
-      "bytes": 1180,
-      "sha256": "bda678cfed09e4681be4da7f435d529a2ccee4988b8f2f847ad25ce0ef7ceef4",
+      "bytes": 1126,
+      "sha256": "1d2bd867d706ea98d1a5677332d6842f26e37b758aff1a0a8086688dd7e7bad2",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionAxle.h",
-      "bytes": 1593,
-      "sha256": "b4d4fbd71aa7374fc644404b35cde0de120022249dfe0293bf2cefc8f83e01f0",
+      "bytes": 1528,
+      "sha256": "ef721de0ebc919aba50225abd432425f6514135536248afd7e06f5063251ebef",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SuspensionAxle.cpp",
-      "bytes": 7939,
-      "sha256": "a952578140dccb8fea8edef6df90ebf4d9d4dfd223d78df124d476c6fd7d75f1",
+      "bytes": 7658,
+      "sha256": "810217e699bda302cadaba86a86c8ace779fbe52c8eb67e4a409047ba232fc3e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/SteeringSystem.h",
-      "bytes": 519,
-      "sha256": "e0ffa4296f1d51ec79972dc72542fb5479821c4a2b8030d88d3dde79c062af0c",
+      "bytes": 494,
+      "sha256": "548d4fa36e35255d4cdaa56b8c5cfd7db645ffd5244285c3a0b03051c4857a82",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Drivetrain.cpp",
-      "bytes": 20909,
-      "sha256": "afe5028ead4fa2b1b4a515f5f2889e5aca5c0fd81853ebc0312c11cdb6e3f7e7",
+      "bytes": 20130,
+      "sha256": "ac480782fc8636eb834e68995c40f94f3f3c2fe38309265a3628868d3b726073",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreForces.cpp",
-      "bytes": 9665,
-      "sha256": "d3acaa7c8b27046a74adaef29f7d90315ccbd667cf2d40268e93a6a658f7fbbb",
+      "bytes": 9347,
+      "sha256": "a7d55efbcb26907d2e1c11ff3d8aba5534312b9a3717ee6f8aefb17541b43aee",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Damper.h",
-      "bytes": 368,
-      "sha256": "ec9c245b21d9b517d8f75508b65df03e25917f15f483231af6345c7442815740",
+      "bytes": 346,
+      "sha256": "73575530b6e9367e63c4d9f5b7d5e1b2649639aa77248657d2e99d4950c8e24b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarState.h",
-      "bytes": 7009,
-      "sha256": "bd98f314c62f1ca83ee2ade242c4e1c635e810c1d744042d799d78e2af500b0a",
+      "bytes": 6807,
+      "sha256": "4eebb0d6b1074a96b44b80b5ab25bde8fc33ce7263ceddc3c9c43e09c9ff6a3f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AntirollBar.h",
-      "bytes": 410,
-      "sha256": "fcd8bbc9329a738880d1b59b8bbb31bf7e5b11e0f6ec3064465563f87d28df8e",
+      "bytes": 386,
+      "sha256": "5925cff4d3cff32521e85933891fbfcbe9304920f32f2bd0084383fd75b78103",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AntirollBar.cpp",
-      "bytes": 1164,
-      "sha256": "11df3eb5f9c1e78213a0c632841216b865cbef0f46291cb38b9f4bfb40f23106",
+      "bytes": 1115,
+      "sha256": "73df9d9e9aad264720cdbf891607798511a5f88a8182bba7b38a0488b600c1f9",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AeroMap.h",
-      "bytes": 757,
-      "sha256": "0e6eff12dc83f59e2d657d7066cc842be04ddaafcfa63ee3fe310690dce0127f",
+      "bytes": 719,
+      "sha256": "6ba4f36a3cfdbe28e0d0dadade4fcc065f8732c3942ce725d904138976d30c14",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AeroMap.cpp",
-      "bytes": 3490,
-      "sha256": "ad7462137adb5bb48e921af1300d5ca9c92969267daeac4390893357ab96e0aa",
+      "bytes": 3336,
+      "sha256": "8d07c8c202b2b8959200695c2cc50d469d0ef9d27a9a5232cc3610a186a60a33",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/ProjectD.vcxproj.user",
-      "bytes": 225,
-      "sha256": "a0c24e8908c9bcc5eb33cdd38762da3a86013fe87f0c681238ec4bcee56d15e1",
+      "bytes": 220,
+      "sha256": "27b3f5d0019f0b79850184e0c27a7384bf8b1335bb9e4aa2e2d414a341e6209a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/ProjectD.vcxproj.filters",
-      "bytes": 15343,
-      "sha256": "0f323cd94da37fd0af736950e32e0ef22db6bcf299cf7ffaa65b079b7d9ce040",
+      "bytes": 14891,
+      "sha256": "119dff090cf47a446d062231095dd4f3a30cf1c404380a3f5ac6b90033ae1fe1",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/ProjectD.vcxproj",
-      "bytes": 21132,
-      "sha256": "591367e5d9a4c501856139d7fde8c0ffe0b1213cc374d30d56eb7d580aa50b0a",
+      "bytes": 20673,
+      "sha256": "8dfc7dacf41a0fba90ddbc8bd953ec922a5312aaf34d3e703a86f7c423684e89",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AutoBlip.cpp",
-      "bytes": 1828,
-      "sha256": "bdb4068ef18aa1ae097ecdae99be0428b8a3b284ec257b575df59da9a734d4b5",
+      "bytes": 1751,
+      "sha256": "829981aa15f267116ef1e3d44717318bf08c0edb3bf138946886b941408bff99",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/development.props",
-      "bytes": 1829,
-      "sha256": "78ada8c88f096888a207453c1b8f789950bbbf8efacb02cd10f4cbdd876090af",
+      "bytes": 1790,
+      "sha256": "10ca5be2df39f367ab762db229b81a1e7217ad1137cb9e081ba52691e2d367b8",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/debug.props",
-      "bytes": 2032,
-      "sha256": "4888f87a10c6f9b866f8a7a4bc49c044194636879c85e87b544fcdbc87989249",
+      "bytes": 1987,
+      "sha256": "389352f2babb7520998e7bca01fd04a5cb5eacce0802c4b42e8d401e00448996",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/debug_libs.props",
-      "bytes": 914,
-      "sha256": "16d329ab368d22dd6e0df26c9044f41e3bc60cb1b0b4bde79ec1f2e4c05669a6",
+      "bytes": 902,
+      "sha256": "f6ea9c715ad16665e1e8dc884ae35a17da1cfb9daa472a934496d515797f8fa2",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLTrack.h",
-      "bytes": 625,
-      "sha256": "ff353b1869cc2f40b9cbb7b4e2309f57ea5babfb6f94f56afdb218842ef9d3b1",
+      "bytes": 593,
+      "sha256": "e204b2d02c05370a449087b1153ee47627afb34c98df35ac619d846acc4c140d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLTrack.cpp",
-      "bytes": 6161,
-      "sha256": "e8c57f6a85e77e7ce006b473538f1e3598f01ecf3f2a482ea576df72bd7895ea",
+      "bytes": 5877,
+      "sha256": "1df84bd9ef77eb4bb3f97cb7e96aafbc9fccee712532c92ddd073e33c52b9b43",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLTexture.h",
-      "bytes": 488,
-      "sha256": "f18b34e071fcd7191a29715347e868fb6e123e395b94a74d016a93f6783d7d71",
+      "bytes": 462,
+      "sha256": "7289579cb679ad730cccc35f475580ee5de823ffc249a06bf5ed600bbbd99c67",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLTexture.cpp",
-      "bytes": 2784,
-      "sha256": "0416296d0492b4b7c0c32b0f33731f2b85903b4ccaf091d746f40376ece767d5",
+      "bytes": 2648,
+      "sha256": "780cda0b73eba3682f9c10ca525c2ac77eaf3528588d9f8a12f1d6fde4f70b7d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLSkyBox.h",
-      "bytes": 254,
-      "sha256": "28b9c30290faff078523032f9155c9b26a44f27c17380fd34d1a6d8a5ddb1b86",
+      "bytes": 238,
+      "sha256": "d95fbe9f69a4645727aaec0e6cd45bfa75660ddcb90f6a29c306893140e18f32",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/development_libs.props",
-      "bytes": 904,
-      "sha256": "c3b3b02f098d0d9882d42e4bbe7ec84eb38a6e7eee2738e13e42cc1da82446a4",
+      "bytes": 892,
+      "sha256": "a3a9126199ea4694c253c1b787b3b6f4e18d6f29ccd3e5982c94b5c3130e74ce",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AutoBlip.h",
-      "bytes": 347,
-      "sha256": "dca7376f00b109b77bce8c575725d10b5f58878a1962ed9740ce0426294aa7c6",
+      "bytes": 324,
+      "sha256": "71bd720f9f6139ca381d3d1c0b303769867e02cb3e0d1f313d08864a2a5aa337",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AutoClutch.cpp",
-      "bytes": 5625,
-      "sha256": "46219710b306454cb0d17bfe44ee95d84d5d64773e80ccf045a8541698efe5dd",
+      "bytes": 5402,
+      "sha256": "010a282aa19dbc9e12874d12ddf2259b410294b6f2d0c7246a19067bf1bf6087",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AutoClutch.h",
-      "bytes": 749,
-      "sha256": "6b0eb40538c2ba13bf881f93757e7862e4c35892ac7b641731dc332f5d92a3c1",
+      "bytes": 709,
+      "sha256": "3a83703881e39b1858650a63560cbc0af9489eeaf0e9b7b8dcbe513d5ce595db",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarSenseiData.h",
-      "bytes": 537,
-      "sha256": "81aecdcbb7c8b94e5878821c5dbad61ce547f5219ab6a5af507992e0efd50401",
+      "bytes": 503,
+      "sha256": "fc20e84a7775f1888f65346658ea4a01dd6538e9417e4f649eebfa7df54a9f00",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarImpl.h",
-      "bytes": 963,
-      "sha256": "346ce10126e4bcce87813c3fd80861b51f77822d1305fb67d7a4bf1315b84383",
+      "bytes": 923,
+      "sha256": "22c028a9e98159a02ba631e143bcc82beac9180a2eb2c73dea3c1b561e4df920",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarDebug.h",
-      "bytes": 157,
-      "sha256": "ba339e827bda7359487454c25bb6d66a151cd4724b91bf5bf4177999dc6a5d74",
+      "bytes": 144,
+      "sha256": "83dba33b5bf1a4fabb16da5c3753a6c918fba9970f98e33147cba1ef9aa9df48",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarControls.h",
-      "bytes": 392,
-      "sha256": "28e059f36d840936ed112b4109936984518993ea3a4b18241d33dff789620882",
+      "bytes": 368,
+      "sha256": "47435b7f57eea30840a736c199d964ee76dda148997672736baa256baf7141a5",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarCommon.h",
-      "bytes": 1059,
-      "sha256": "65176c0f48a1475b97042deec86b8e8991b0f923aeefed9d222b85b2fdb3bbc2",
+      "bytes": 997,
+      "sha256": "ceee08191569cf3fb8837bcbe8089c8e76fb2964132a48cc35baf758724a59fe",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarColliderManager.h",
-      "bytes": 315,
-      "sha256": "e57812bae21dda67cd2e52ed6816a986d30197fcd2b86ab9ad7936b5bad056ef",
+      "bytes": 292,
+      "sha256": "15ff7f20b4cb726d2c5329d2ea8b81d47bb5184ed1927770285ca20900181919",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/CarColliderManager.cpp",
-      "bytes": 801,
-      "sha256": "ca03e4c794efa90a54a70cf400b86493d081226818456892c7852b1b1ed5c560",
+      "bytes": 765,
+      "sha256": "803de3eaf10c7fdedc43b3b7ca69e26af3d64a7d53b2e1451746f73bbdc2ce6d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Car.h",
-      "bytes": 7689,
-      "sha256": "209eb85a0eaca72a1333a3401e2417a1a53a1efe6aa02fc7fb8e9142c4578a1b",
+      "bytes": 7415,
+      "sha256": "df70d195cda261b456a6eb82861e83ef336703efaa6a900078b57f31538eb276",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Car.cpp",
-      "bytes": 61803,
-      "sha256": "0330e1f96e7666f58dffcb8f712a35eb809c69017edd67691890ca89249ff1aa",
+      "bytes": 59752,
+      "sha256": "54ee7c65ef3c99adb292e3cd335df653c645f3f59882ead31a0f51f40dd1d4b6",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/BrushTyreModel.h",
-      "bytes": 574,
-      "sha256": "0b05b1aaaaca0b505968288e24a369a9f1b5226471ed2ba1b7555a4d9fa98d22",
+      "bytes": 539,
+      "sha256": "dffc5841db140686e93cb3c1b2d1cfa085256ad1579fba0d5e53c97c523c422f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/BrushTyreModel.cpp",
-      "bytes": 870,
-      "sha256": "f4549729b61a8b759aec5457fba9c67e66325211b8b800b66b107f8c230f8064",
+      "bytes": 836,
+      "sha256": "afe7f80c5a40431d2dba6fdfee74526525f01259dc7183b27b9c70598d2b568b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/BrushSlipProvider.h",
-      "bytes": 682,
-      "sha256": "e2acae66b5c278a4f2987f9d260c9bfb9cf1c3e9572cee72477163f04dd5f105",
+      "bytes": 644,
+      "sha256": "8c4dcd8ce7494cc215425d6d92d13f4fef1ac6d1d0d3ce3af1cf7c580dfd2544",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/BrushSlipProvider.cpp",
-      "bytes": 1265,
-      "sha256": "b539d83eeb4d0f2ba750ad8f5d6f32d275d9734410f33617818b046f3fb9aee7",
+      "bytes": 1203,
+      "sha256": "de8157f514dea812cce749de45741a23c17f7ecd39a2bc8ab1167376de1d98bd",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/BrakeSystem.h",
-      "bytes": 1387,
-      "sha256": "e2fe488857c52978c4cdcf1cc9fe7415763851d6bd70f97f38ea86e0e1aaae18",
+      "bytes": 1319,
+      "sha256": "8bda2f6bd2b435fde852d24383b7cee6a272a90c0849fa1b588b5e8ece6f9396",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/BrakeSystem.cpp",
-      "bytes": 4817,
-      "sha256": "4e1bbb1e45aa5b241b236d54adc046745b09b54c1df854923a56f69e58012675",
+      "bytes": 4638,
+      "sha256": "f9d9d87de46a51193052e6b307867831737c3477a3b54ca278eabe89bbaa98ba",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AutoShifter.h",
-      "bytes": 435,
-      "sha256": "b129dbc45ab9a53b20cdb092f39e63290932042d1c9095107a3edb4f70e9e052",
+      "bytes": 409,
+      "sha256": "d1b77b1411a4684ad6c6d27fd22fa3449b53d9a17168dafc8d81a6239dde1528",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/AutoShifter.cpp",
-      "bytes": 2792,
-      "sha256": "e6b3fb043cfb4a828dd52f671e43a389f1c06c94243acc71b0ddb0545e3e7293",
+      "bytes": 2673,
+      "sha256": "d8653226ffa92c42b006149c8acb8849ad2fa6f7b63e171aa1916ae6d015d6e9",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Damper.cpp",
-      "bytes": 591,
-      "sha256": "281a54aa7ba5af59e530751a30028b1c65cfafd6ac91b686c848eccbb70e6e51",
+      "bytes": 560,
+      "sha256": "db67cb3e903f47f593c8fe8b918f2870b826f379caaf0e45bdbd71ed16155f12",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLSkyBox.cpp",
-      "bytes": 2901,
-      "sha256": "de0e19ec0b673ff5f19a128ec23e06cbf25fd8437bff83da98d22aab3477a0bd",
+      "bytes": 2821,
+      "sha256": "42406190398ebfec9e580e73a1d2f9df9ce42425e9593ed8b3d0d4de67547c4a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreModel.cpp",
-      "bytes": 4386,
-      "sha256": "367d344476b882436bfe4d17c247f170a212a5660512eef3d4db9dcc0b30f30f",
+      "bytes": 4223,
+      "sha256": "5ba60e637a47b3fffd59e295100ff44159552f8de8b85c21a9a80f249cc2518c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreStatus.h",
-      "bytes": 822,
-      "sha256": "f7ccd230c9f43a1347b9a14e79fe2deb902f762e793b98637be74970521ffb48",
+      "bytes": 774,
+      "sha256": "b130b965d4d6e2f6b57347b4be7d92d4f025bc540c5b794bcd80393d6c76cb91",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/PhysicsEngineODE.h",
-      "bytes": 2478,
-      "sha256": "bc894ae2d52417308b44b9646f570deacd0367721debb21ef502c930c6c0bfa0",
+      "bytes": 2405,
+      "sha256": "b84d03dbcd3fd0db34ccc99e7afc33a174baf5a7459d6a7189232527deb75933",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/PhysicsEngineODE.cpp",
-      "bytes": 11272,
-      "sha256": "61f3a646ed9eab87e4c2698e59ef6e238c19b396693a867a7319b97223d795a3",
+      "bytes": 10898,
+      "sha256": "3e3e2124eb20330ff156bdc59336328eb6758adedacaea37e5705d54a0469a7f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/JointODE.h",
-      "bytes": 1115,
-      "sha256": "be246617a7763ca08b78458698769de55740539db70f39bfec598044c2e4a579",
+      "bytes": 1071,
+      "sha256": "bc34669820c12902b3c0294f15b7e9b496a3fdebec5bb23be78ecf03d8b8cd2f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/JointODE.cpp",
-      "bytes": 2560,
-      "sha256": "3c505bdc6f37dc061fa4948d1c8bb07951094d93ac4d66c7aff9015b15e4f3ee",
+      "bytes": 2470,
+      "sha256": "bc466b15af817ce50813ea98a1102b3b42dbabd9e8531864a9fc82f52c6c1e30",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/FlagsODE.txt",
-      "bytes": 148,
-      "sha256": "cb1365023e007c91a3689aa4f832607de2069435a40ea861699bb9c58d63a3e2",
+      "bytes": 141,
+      "sha256": "86d7a4e9778c47e6106fc6b768be6ac23205042d2708d10989abfa6c997e4a23",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/CollisionMeshODE.h",
-      "bytes": 599,
-      "sha256": "50c5fc4820faa8f2cd164bfc9b06766c42366d7ccc6929f149457881b10ebd42",
+      "bytes": 574,
+      "sha256": "c93fe894020adc6cf8ceb67cc9307e4bd82aa0363a317069e4e28228d688e45c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/CollisionMeshODE.cpp",
-      "bytes": 1595,
-      "sha256": "8e15577e36fd9c6e94212ddd826c15bdbc4e40ab4c2e201d9e0e7a995150e34c",
+      "bytes": 1531,
+      "sha256": "eba771d927278483cfe63952a6adf6ea2da5e02994995c5a457e9b50ae0ad6a2",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/RayCasterODE.cpp",
-      "bytes": 574,
-      "sha256": "4a0e487279131e3b5969c492d0953ed4d23444dd5f8a4e5cdaaea67c7f1ef599",
+      "bytes": 544,
+      "sha256": "884f20d724039b3ee8569c0680ae4f7188d2923a7ccea8d92e8220381cc2adb5",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/PhysicsFactory.h",
-      "bytes": 180,
-      "sha256": "905a745dda3eee9113170baadbbe0ab027c4f2e76edab0bceec14736e4c1b08c",
+      "bytes": 166,
+      "sha256": "615d6a4c48750c6c8a8938992091ee89f80632ce9ff6434533d0c06eb7bf4a10",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/PhysicsCommon.h",
-      "bytes": 66,
-      "sha256": "9567e78de6f0b847ed01d35a4250d752e84d21d0b4a17d16e6bd9d4afd1db10c",
+      "bytes": 62,
+      "sha256": "014db32949aff9086a1147b7fdd3262494166d074fc5091ddee702f96b0e8b4a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ITriMesh.h",
-      "bytes": 461,
-      "sha256": "c5c33c1bfa6b191f2ec53cf822faae55e419acc3e72541e5e64a619053b351a5",
+      "bytes": 436,
+      "sha256": "0360190fb137d2ef42bd415d3cc9c114ca8e05eb1ccd33e293890df6880a1163",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/IRigidBody.h",
-      "bytes": 2080,
-      "sha256": "4ab8350f0b788b416d393f4f36efdbaa3d8e4736f1c937c4473cd43881104ce8",
+      "bytes": 2027,
+      "sha256": "a334c2f16d4c7db1f55c67e2ea051bed85b0d48ec4aac7ca7ba6dc2cd0e13a1d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/IRayCaster.h",
-      "bytes": 363,
-      "sha256": "78d1a442c06673e37cdcb10ad9063ea43a37a178026e12c762df8b31e1d209a8",
+      "bytes": 341,
+      "sha256": "ed8966aefa85c47d3eebb5b99850e16e5d35f255962eaa1fbba5cb292a18fe1d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/IPhysicsEngine.h",
-      "bytes": 1381,
-      "sha256": "1fdd2ca8e693a90f5d2f3d33cf7ea844506ae2eb22209112f7cfe9957bc46f99",
+      "bytes": 1349,
+      "sha256": "f755a489716f40b14ad740da60c5574b3f8ac2446e6c2e22e743cb9734bc88ff",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/IJoint.h",
-      "bytes": 278,
-      "sha256": "97c9a3e42c7632dc0a14d1e65e5280a0acab24d29dd25de6ffe534bbe72afb4b",
+      "bytes": 263,
+      "sha256": "16b062e75b5a165c81fb031cef1abaf016c427f9218ef0c11bce43971e2c661b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ICollisionObject.h",
-      "bytes": 335,
-      "sha256": "5adf7f5e2f0e69a3e48042a10feec812324359595e51f72f9c07b0787151f786",
+      "bytes": 318,
+      "sha256": "2eaf36902e4c71be37cf151015049af69e6f49adce6c176541c88f5ac3773eae",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/PhysicsFactory.cpp",
-      "bytes": 228,
-      "sha256": "205243f6d7c96f8bb4a0612b0c1a58d6ce50af3db0df24c7f135d6a1a6534259",
+      "bytes": 217,
+      "sha256": "a09aca06debaa848ed5a70a04e58513a642289b32607d4217dfab87ac8a2ea5d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/RayCasterODE.h",
-      "bytes": 667,
-      "sha256": "85b4a117c0fc58ddda0a43ad01a64fcca44f5befbf5d20f25723db47de6e1538",
+      "bytes": 636,
+      "sha256": "d0a2b9f3e9f20e6070a4f5f186ac250cd4a221ea67390e905a3684c68fedef63",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/RigidBodyODE.cpp",
-      "bytes": 7906,
-      "sha256": "227bb6bf4e7dcf0cccb21e8dfab84eabd95548f520b44983fc44abf5a8a9eb2f",
+      "bytes": 7587,
+      "sha256": "21ab8f169c851a252afb694fef5073b92be944e6229183c998450991f1488838",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/RigidBodyODE.h",
-      "bytes": 2194,
-      "sha256": "698dde8d019cf331f5f7b3016081423542f1032dca9ca5fe6eb4b539bf16cc50",
+      "bytes": 2134,
+      "sha256": "123b79d38091b18191e0c19d9fe8398a1b17f45ff0efb7f510a203fa3907332a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
@@ -626,350 +626,350 @@
     },
     {
       "path": "platform/model/projectd-core-develop-src/PyProjectD/PyProjectD.vcxproj.user",
-      "bytes": 553,
-      "sha256": "502b4146cd17cbb876ce3d8e540ca2f8624cd0cf1522e781d3d1ea25ff642d11",
+      "bytes": 545,
+      "sha256": "1a0b36592104fc189e75ba275a3bdf2f0d2bd9d16f06a7daf28a9f114156f8b8",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PyProjectD/PyProjectD.vcxproj.filters",
-      "bytes": 259,
-      "sha256": "5617d59193ddcb4b4a10601306bcd0acadce4cf66b75b361386a101b477019a3",
+      "bytes": 253,
+      "sha256": "ebe102bf967cd8758292bbfe6c8aa8e7f640d0a63e5c2604f8f60de79c1f962b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PyProjectD/PyProjectD.vcxproj",
-      "bytes": 5538,
-      "sha256": "6566eff5f4aeb3c831bca8daa9629a34328cec4b45f9b3314100d7696df0fa4b",
+      "bytes": 5438,
+      "sha256": "4731567a65c8087170d2654d673d10454a5c345c6a47da491bbe5894a05a13a1",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PyProjectD/PyProjectD.cpp",
-      "bytes": 27167,
-      "sha256": "001682b07ee6e66ef539ad2754d1b1408be97feaf30e46eb3a9aa19906ed42a9",
+      "bytes": 26305,
+      "sha256": "68c1eab07549f944e5d3a4d392aac85f106391941f3c9e796d278f15a7f794ee",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PyProjectD/dllmain.cpp",
-      "bytes": 436,
-      "sha256": "b819d5d4808f66496fb907650a09615d5f330297853217af226d11d7acc5874f",
+      "bytes": 412,
+      "sha256": "b7febbddbd15e38722dce5222799daa90bc4094105575283ad6d626cf8a3d376",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/Track.h",
-      "bytes": 3031,
-      "sha256": "68d3185dc2d654cfc2f6a9f62e6a678158f72885e2001d2417865865e4565876",
+      "bytes": 2931,
+      "sha256": "e00f21352e0d13b20956bad3950e59010d2ff364cd0e326885d6444d3b529629",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/Track.cpp",
-      "bytes": 18747,
-      "sha256": "23b1d1cdcbf16248f2de0e903d11defd0525b1eecd569236ce302cf6d0a6ff30",
+      "bytes": 18047,
+      "sha256": "87554fa99a3eab791a5ea83e652b28f4617c1f2864548a1366da98a8597bbafa",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/Surface.h",
-      "bytes": 953,
-      "sha256": "440f10cc13446f791d610930469d63ac5427b02f295725a085af5d06b32b751a",
+      "bytes": 906,
+      "sha256": "0236a1a704d45556b58d997ae75ae98025c72a892eb3fa474219eee38d67545d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/SlipStream.h",
-      "bytes": 485,
-      "sha256": "b035bba9432f0576d9eb5b0d6624f34329e0646cfd2156303b6ced01a81e1bfa",
+      "bytes": 454,
+      "sha256": "c0b3052a974a8c1447bc3a3899e7ba7de2d0c0708f04e1ac49de54e7aa420f34",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/SlipStream.cpp",
-      "bytes": 1641,
-      "sha256": "1500397614fa969dcafe904567da4c373d725d00d6781accfd42359647891c03",
+      "bytes": 1567,
+      "sha256": "bf0271a3e73e49a44c2b998e905a636ecabc56b8d6112abf25c71f8c8b3fcf04",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/SimulatorCommon.h",
-      "bytes": 506,
-      "sha256": "a40804eea04fcebab2906301421715cb2d7b19d948aca7b3d92ee7d9473b19dc",
+      "bytes": 484,
+      "sha256": "fbb66fba5f6adebdbb620dddc4ff4b12656f6a04099584e387d7001d3f291be0",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/Simulator.h",
-      "bytes": 2740,
-      "sha256": "c6962460e470796cc551a3e920173a3395b09e351491ad71d4eed1f83a7432f8",
+      "bytes": 2608,
+      "sha256": "6078fe96f58d9c24502cbe78132add5e422db206a614a39fa7f9bcce3af5d924",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/Simulator.cpp",
-      "bytes": 7969,
-      "sha256": "9c9dd2f162950fd2d91f41adb8fcdaf14344eb49c0a0db4f30728bf419823c5d",
+      "bytes": 7618,
+      "sha256": "9202695c6acec3d3b45a44b49e6f3570a3b492031ea647f09e42a8847406c2ce",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Sim/ITrackRayCastProvider.h",
-      "bytes": 488,
-      "sha256": "c1a11d78c7a5ba4fe09ed6a46a663da98f9aba673214b3e4a85cd0eb1c6ed39c",
+      "bytes": 469,
+      "sha256": "f082a0ead6db12bcdb2956c11784f976609cd81f10a36a497f7b31683711816c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/TriMeshODE.h",
-      "bytes": 431,
-      "sha256": "20cb85db47721c782dddb37adc8c3a907f66de80213908c23b48f9506268a4a0",
+      "bytes": 409,
+      "sha256": "d7edd36421970d60574580f749c9fa101fbe1b5453ca82ffa006f9799f2ae6a8",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ODE/TriMeshODE.cpp",
-      "bytes": 661,
-      "sha256": "b908e2a50800d93ef0a49973b9ae89abe395958c0f3a1d97edcb33601f069a16",
+      "bytes": 617,
+      "sha256": "21c3afc65e0fde7afba16a533e7a38bf57b9d509369d9357974ee1f6d6586c55",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Physics/ICollisionCallback.h",
-      "bytes": 361,
-      "sha256": "04f4bedd9d48e5b8e5ed8ef6bd0859c5f39e3d192d25a0a234156ea57b493bfb",
+      "bytes": 345,
+      "sha256": "0436a1b3be33bf9cf70cf85c7d43b0cd6b82b2be3b42a87bc5ca668a211e8c7e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreModel.h",
-      "bytes": 978,
-      "sha256": "f673c5bdcf6783c453d6291613d8fab31996ea28126fb729784b3b8264a9cae5",
+      "bytes": 929,
+      "sha256": "49489e261fc2734f813a22759eb457cebe2c1b90c5dcfa292afd74a683b9a3db",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/VertexHash.h",
-      "bytes": 2788,
-      "sha256": "6e2366ba1eecedb133d127f1815e561066c9011bbbaa1fcc19b9b6d196baf852",
+      "bytes": 2681,
+      "sha256": "d1b6badb0a3ce2736271abb7654a9556ba254a003cf6666fb365b3192ceda383",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/String.h",
-      "bytes": 1031,
-      "sha256": "7d430807ec540e510b5835eee39348953606a3816de2fb9e43f2a6d58822e76a",
+      "bytes": 997,
+      "sha256": "713f16b2b683784149c2aa665cc1ca8223ce0afb8b25ddcfe19c8f6a277ea1ae",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/CubicSpline.h",
-      "bytes": 372,
-      "sha256": "96781f2df7c2dbfac358b4bd5c13f7b0eb24b1b2d4dd3fa4d9fdc724b86fac53",
+      "bytes": 352,
+      "sha256": "9a46827748c6dd373f1f503b86919909221dd4a8ad33f6b02b7b936e3b3cac3e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/CubicSpline.cpp",
-      "bytes": 258,
-      "sha256": "0f4005b0a6a658b6042f348ddd56a62ffbe02589a78a9365aa5388c061ea3a09",
+      "bytes": 243,
+      "sha256": "92bc425eb7afc285d05f031ec3439264fbc89aa6724652d84866741abae2f83b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Core.h",
-      "bytes": 983,
-      "sha256": "22dfe801d29cf10ba04b0ad1da412e4236890d9fd48339ce1283eaa16908f450",
+      "bytes": 940,
+      "sha256": "f1c192eaf0605d56361e4094d968f3e958734f56a9b07c22c2c2aa83ddfebe8b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Common.h",
-      "bytes": 88,
-      "sha256": "4dcba5a9fc20e23c713fcba00f2e6f5c1c74cfd17ee70f50b8c576797cd3530f",
+      "bytes": 83,
+      "sha256": "b44ae21a8d0c6b0a5e3f92895135b20b90d0509709a95349e8f847cde1b651dd",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/ABIValidator.h",
-      "bytes": 751,
-      "sha256": "5dbe85fd9cb238da0f75ba478542cd2a2ae1fd146d2d2438711492c95f516b06",
+      "bytes": 716,
+      "sha256": "93cd9e5b5014b2cee0cea81d723f859bc549dc4ca7434952cd4029b9ba015958",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/ABIValidator.cpp",
-      "bytes": 652,
-      "sha256": "0a52901359709884482c86cd21d5dd3b0a97ec594163667769378ecdbb9a1949",
+      "bytes": 618,
+      "sha256": "22b99ad0be53f565690d4bc1f5de83ff008e0ab80b365395f3c2f350182685df",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/.vscode/settings.json",
-      "bytes": 1632,
-      "sha256": "26a6371e290210b131726cb26759344d98591d2ac5df40ed7e67ec2a8745f9c1",
+      "bytes": 1568,
+      "sha256": "d0440418aa8cb9c1fff9223df914f97aed63d231ac4bba26eb3182140b2bf665",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Curve.cpp",
-      "bytes": 3387,
-      "sha256": "96a1b4c0e4709d3796054870d9759b7aa6d960290377434f0e091b3aac6c0289",
+      "bytes": 3185,
+      "sha256": "9d8c82b5ecb2c076b4f45b342cf59c0755789445609dfe4729495db6c64ccbe8",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/.vscode/launch.json",
-      "bytes": 856,
-      "sha256": "fe2dd6c478ebaa7b857810df3b449cc9611ac8491d5dd90449571874b5eebea6",
+      "bytes": 833,
+      "sha256": "5a8c8a3eb3c7d0f81d41dd54a404b160ea2f27de8312cb93ec8e147f15250e67",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/WingDynamicController.h",
-      "bytes": 936,
-      "sha256": "bd17fded8797a051c58238b1586b548a9b9dd3f077ba6c43e2b93444a4a6663a",
+      "bytes": 887,
+      "sha256": "5c5c730bfb12aeba79732d1b51e1607a5ee2bcc291bc23bbd64e8ab30bd7a253",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/WingDynamicController.cpp",
-      "bytes": 2806,
-      "sha256": "e5e8144fd555a98760b1b2236187af5907a0052b137c4d1db21678df4d285b60",
+      "bytes": 2694,
+      "sha256": "635892b43524355c2b73d14b583c5fb7a4746e91f7b09d3edbcbc5d45dc101a6",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Wing.h",
-      "bytes": 1661,
-      "sha256": "9c06a2447d2155b77779f9736adf35b6a44157d13788516e5fcd9a4f9f8faca1",
+      "bytes": 1584,
+      "sha256": "7c751bcebb22cb6449220494f375d47123a41f707d6e579d3d07fe003dc90a3a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/Wing.cpp",
-      "bytes": 5378,
-      "sha256": "fb308c0f2ae94ab3247989cd4784dc3245ff5f2e70b5b654f4d204f626c24328",
+      "bytes": 5165,
+      "sha256": "1851b5ea1a2372ebbd9748962a64236fb59905d0f995fbd3c16f49737190188b",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreUtils.inl",
-      "bytes": 1106,
-      "sha256": "0173c76badaa58622ff400a844311ebca53a539a9257c91c4fb2331a36b357cd",
+      "bytes": 1057,
+      "sha256": "534f1fce50d918e4aff92de663c44ec95a720ed5ff7bfde0a90376acccf666df",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreThermalModel.h",
-      "bytes": 1284,
-      "sha256": "44786fd6bc086f65028fa1173d4fb6faa0e1727b7a9e9d47874bfd8380104b02",
+      "bytes": 1231,
+      "sha256": "39f686acabf001d2b2e8419e642fae6c2401a3d98765a54e9a1002706a1d0380",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/TyreThermalModel.cpp",
-      "bytes": 5284,
-      "sha256": "f3fafdc85ae84dfaa01ce29316a48c4f164fed7d60d51fce6c4da493d70da92b",
+      "bytes": 5063,
+      "sha256": "9a9a5898375c8f2eb287e2f184e060c51d20304fa481bfeb9bb9e5244c68ea4d",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Car/.vscode/c_cpp_properties.json",
-      "bytes": 382,
-      "sha256": "e6ad23ec81916c7229439e5c9ce7bf7400951d819d1f95c47ad2af6b7ab64d61",
+      "bytes": 365,
+      "sha256": "93d5479d94ed6c0fffcaf34fbf4b58ef79a973c2bd177b7b850f3245eca731b6",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Curve.h",
-      "bytes": 852,
-      "sha256": "f75bae49da85dc5d32facd62979f721053ae3d028a3c185dc066b1ac63864db5",
+      "bytes": 809,
+      "sha256": "6e8fe5591c76359d0d3b1758f7349d95f8df08983ad092d4b9cf0b03d8bf209c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/DebugGL.h",
-      "bytes": 758,
-      "sha256": "9cc50088cb27f68f1373f44cd882e452b2236cedbe4dd3a4c6b4d51f57f50b55",
+      "bytes": 722,
+      "sha256": "89603cb05ad749c2e374310993d6e6a1e84ebe1eb7691197a69b80edcf176a85",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Diag.cpp",
-      "bytes": 1377,
-      "sha256": "b32bb4b49a1b57c973f41d5656b6e3debcbef78a4f182dee63a231bfcd5b1f82",
+      "bytes": 1307,
+      "sha256": "bdaaf551781ded5dbcca4c992761b8e80036b284e1d765d8b3907f65d0e2f1d3",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/String.cpp",
-      "bytes": 2776,
-      "sha256": "0d9fb0b1e3063fb976b2c7e69f6716318573dea570b7ab8b1e157eaa14e8b664",
+      "bytes": 2632,
+      "sha256": "b626c9306e67074dba0542cdf27cf0a41378b85019359a33a617d6ab3fe2c13e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Spline3d.h",
-      "bytes": 1211,
-      "sha256": "858dc6472141acab0e5bef0741df05f86d802ea1d2d9510df0db3e9c6449521c",
+      "bytes": 1160,
+      "sha256": "a906093f230c4d64f1d784044c79376479cd1188a91154e67d55132de0eb5fe1",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Spline3d.cpp",
-      "bytes": 3579,
-      "sha256": "48c88cbde03accd407107bee23982d8cf86313479f0cf4aef499b3f0803002a3",
+      "bytes": 3415,
+      "sha256": "1c68b5371f5ad154ac07f7008aab2c91deb176bf7e635e49b701b1653446ca53",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Speed.h",
-      "bytes": 411,
-      "sha256": "227d3f9bf1f5e62ca31adafff40bfd36203ae33fdc46d4af5037d7219e190c00",
+      "bytes": 392,
+      "sha256": "ebbd8b13aeb8eff14cde5e16ee121a0324284df69aadcff37d99957afdb4af85",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/SignalGenerator.h",
-      "bytes": 316,
-      "sha256": "ee2ba0d44bffc71be70795dc02a36ce51b8cf3f5f6c0c0de5c4e12eab10a8fdc",
+      "bytes": 292,
+      "sha256": "6a63db524c6d4c51863929216273f6315f7f0523313bdae7e3006ebf7cd635b3",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/SharedMemory.h",
-      "bytes": 393,
-      "sha256": "0f993eb43781acccaf0dc86859945bdd84db001e87eefa4cead4e21745c6ad50",
+      "bytes": 372,
+      "sha256": "f7afd625aa72aeb030b9ef6bc364788ef9079d5694b37aff48725dfed8e77426",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/SharedMemory.cpp",
-      "bytes": 1526,
-      "sha256": "b09273f7b976e8b21da074942781bd071817f53512ad8e08d3572548d3882f21",
+      "bytes": 1442,
+      "sha256": "7de014da3ab95d0c47c723c12ec281a9f3bc2b5dfd467c07b717db12a30abc61",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/PIDController.h",
-      "bytes": 301,
-      "sha256": "4537fb18ff30f2f742040f0e75da0a437fcd95d47f90df87710596909b6c1001",
+      "bytes": 281,
+      "sha256": "22aa1cd6cad78a579e85b17c031d84d8ed84454e8d19d93701c1963b26fb48e9",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/PIDController.cpp",
-      "bytes": 646,
-      "sha256": "dba0e8ab17fa23002e08c0faedcdc442b1f389e8f67d2934c4ecc7fad013d4d8",
+      "bytes": 608,
+      "sha256": "87cb74764c9d4c06a43f9d4753cf5e9e0437f5205f85907961d20cd58b9bc0dd",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/OS.h",
-      "bytes": 1303,
-      "sha256": "de16e77d3c319a1d879f4eca5995ddc1ef0d5b00c303794105a07ea0974387be",
+      "bytes": 1257,
+      "sha256": "5d0491b8869776ceba78d49ea46f1ba985be1acb1d3a998602595c15f0dcb80c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/OS.cpp",
-      "bytes": 5261,
-      "sha256": "b1f0c313c1145f7101c5dc440abbee754069a7b9e017d0f68073c6509a1c86a2",
+      "bytes": 5011,
+      "sha256": "d7b695bdf61fc95faa753673b65c0accb7f933fd73bb0c03cad0e93ba6846a45",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Math.h",
-      "bytes": 7756,
-      "sha256": "cd5ef46c7b96777ee706997544b1a0aa495b902c143d0bf48210007c989e4611",
+      "bytes": 7527,
+      "sha256": "34dbcab2900a7a734c570116e34b5c4bd6fa0ac2d8896522f15a59c435bed588",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Math.cpp",
-      "bytes": 2747,
-      "sha256": "75d3b7130f1e2fcd58bd6214a2b56f02cde075d7e951e92b906a6436ca1be19e",
+      "bytes": 2610,
+      "sha256": "5aa4b4208287cbbb4f63a62e092a0b30a64c76bef41b68774d2ea6f1aa04a769",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/INIReader.h",
-      "bytes": 1900,
-      "sha256": "41d386428f25e495719f177ebc472a2b47d7d3fe160fd939698c79a5bedb29c9",
+      "bytes": 1851,
+      "sha256": "11f6327462bf708462186abdc20b4c1c836e29ea2db6dec6456b563afacb224c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/INIReader.cpp",
-      "bytes": 5895,
-      "sha256": "f124776baf11a0421df039816b7a7743b66f278a132826fdda41738744f643f1",
+      "bytes": 5640,
+      "sha256": "c71d739e97f591ba912c2fa1480a180eac59c73c6f671f18061ef36d6378770f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Event.h",
-      "bytes": 814,
-      "sha256": "e424bd0b27c1610d437c6356648f3313eb2b8df3f0ac846f0b2ee6f757837443",
+      "bytes": 761,
+      "sha256": "938ba4bb53f789fee249affa922ba6e3bf483e684e6fff9d5787591cb4037ec6",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/Diag.h",
-      "bytes": 1994,
-      "sha256": "01c78891edd7c2a5593826716551918292651f6bf1003bb1f70781dd18373a44",
+      "bytes": 1930,
+      "sha256": "99b1e31f22ca385bf717f93e897ee8385a5533b58d43f10db10c8c10b8bc7b18",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/ProjectD/Core/tkspline.h",
-      "bytes": 14583,
-      "sha256": "c004a8e0b8b5dc058725e84b0f74ad56d5f9cdd07beb4ac82eb1a31b72553208",
+      "bytes": 14116,
+      "sha256": "c701386beb4abc28e7269b9411d212df27adf1ffc829cf0084a0fea545b64adb",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
@@ -980,26 +980,26 @@
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLSimulator.h",
-      "bytes": 325,
-      "sha256": "255cbb0a2a746b4a5574146de7e070abf8e2856eb63eb4f16deaf25d25e5d5b0",
+      "bytes": 304,
+      "sha256": "4a0550fa714e6ae1bec31226cfc78f3c3a9569fb63aabb4bb7f7d3abe55e9121",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLPrimitive.h",
-      "bytes": 309,
-      "sha256": "5389ab5d1435b17984b0fb0018b80e597495007a1c954a8207f6a856e37fb180",
+      "bytes": 286,
+      "sha256": "9b0fc78e120c3f498df8f0cc44c6d59b338239beccfdba3209639beed37e9dfb",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "chapters/05_case1_visual/data/100+ston+86/drift_threshold_sweep.csv",
-      "bytes": 26015,
-      "sha256": "a58b7e77655444575eba4c44096807b590a7c3e0da7643c597e633cbf25409e7",
+      "bytes": 25774,
+      "sha256": "5a5837c84891fa5d9ed865c77e93dc86b73281755cebbcdf8cf315260341f767",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/05_case1_visual/data/100+ston+86/drift_sensitivity_20260907_140724.csv",
-      "bytes": 760640,
-      "sha256": "c58af37930fae7bf6dd12393c6b8b2dd5425286e889cef0d31ca74505744f6f1",
+      "bytes": 756544,
+      "sha256": "8613218cb8cc038dbf952e4ed5c1bef1e7d2864c333eacc12d401349e10517ca",
       "role": "request-level persistence summaries"
     },
     {
@@ -1034,50 +1034,50 @@
     },
     {
       "path": "chapters/05_case1_visual/data/80+ston+86/drift_sensitivity_20260907_143010.csv",
-      "bytes": 800599,
-      "sha256": "01cd1a65e4e8739d367ad6a6ced4be8a5a3dcfd6ed99f3cb9125b1b8d2a2da2f",
+      "bytes": 796275,
+      "sha256": "158028403bd8068544fe8ac6cbd0bd76aaa993dd6e8c820904e7661e3666643a",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/04_timing/data/ks_silverstone1967+ks_toyota_supra_mkiv_drift/stage_summary.csv",
-      "bytes": 3244,
-      "sha256": "45cfeb9aa62133b6cca13eb23c8092e8313af7045bcc4073a998daf2413a64f3",
+      "bytes": 3225,
+      "sha256": "04f301eb37ffdf0644db3c90be33d6cf61f3236995b4aae3a1a28dd2031a2f5a",
       "role": "processed timing results"
     },
     {
       "path": "chapters/04_timing/data/ks_silverstone1967+ks_toyota_ae86_drift/stage_summary.csv",
-      "bytes": 3229,
-      "sha256": "537b774bb8e9692f584c5815f085279917f3927296e2f356bc2e36d4197e8bd8",
+      "bytes": 3210,
+      "sha256": "08a1b2469111133b1fc652ca0c15df26f97cef585932409d4e405803ac7557ab",
       "role": "processed timing results"
     },
     {
       "path": "chapters/04_timing/data/ks_silverstone1967+ks_toyota_ae86_drift/selected_rows.csv",
-      "bytes": 376660,
-      "sha256": "01a7ccb33e78844cfcc346711f7fb42b918f3027a44cadc5d11614abb4b26e51",
+      "bytes": 375858,
+      "sha256": "ea84379238b24a7e163c8f6c2eb7d40f064b4905c5d2b4a2623d6073d5a7fada",
       "role": "processed timing results"
     },
     {
       "path": "chapters/04_timing/data/ks_barcelona+ks_toyota_supra_mkiv_drift/stage_summary.csv",
-      "bytes": 3267,
-      "sha256": "5cb1c919ee4d545d3640decc92f835fac77b1a35c3bb222568ef2dffe924ab0c",
+      "bytes": 3248,
+      "sha256": "9ad593f46a52e0d9ddeb9b60da19a10e4fe6548845b94ad361751195f94c94b0",
       "role": "processed timing results"
     },
     {
       "path": "chapters/04_timing/data/ks_barcelona+ks_toyota_supra_mkiv_drift/selected_rows.csv",
-      "bytes": 521078,
-      "sha256": "ba16f006ccb70a6ba27e2e0567daa2a8323f111b17354b0a198d7ede66970af4",
+      "bytes": 519967,
+      "sha256": "5600776e42f0ccee3f6113ed051bf69226f2d23aad3b6f980da1e9bab8f07ea4",
       "role": "processed timing results"
     },
     {
       "path": "chapters/04_timing/data/ks_barcelona+ks_toyota_ae86_drift/stage_summary.csv",
-      "bytes": 3282,
-      "sha256": "0f722f7bed29e3e95fcea8a03ac8d54ba036f829aab8524ac5d5b6af7a8d8097",
+      "bytes": 3263,
+      "sha256": "a6940150e800252f9845c8fd3c99f93218a7dcadd5c76b7d8f0a83380dc461ce",
       "role": "processed timing results"
     },
     {
       "path": "chapters/04_timing/data/ks_barcelona+ks_toyota_ae86_drift/selected_rows.csv",
-      "bytes": 517527,
-      "sha256": "17da2d92a9acc8384c8c13b9908b69a2524d9e7d37e16d0b9fdc4877c6b1f91e",
+      "bytes": 516424,
+      "sha256": "782031326adb9ce10d242f565774ca122c0756db5409d654e4184571e00a6b2c",
       "role": "processed timing results"
     },
     {
@@ -1088,26 +1088,26 @@
     },
     {
       "path": "chapters/04_timing/data/ks_silverstone1967+ks_toyota_supra_mkiv_drift/selected_rows.csv",
-      "bytes": 382932,
-      "sha256": "bf21940fa2d0204b15ca033fed71438ec1b411ba19a0d297e923bb11bf9caec7",
+      "bytes": 382112,
+      "sha256": "e8a9e9ada23996c36f457093279c00d8edef35f64880829ce989ac99540c5792",
       "role": "processed timing results"
     },
     {
       "path": "chapters/05_case1_visual/data/80+ston+86/drift_threshold_sweep.csv",
-      "bytes": 16592,
-      "sha256": "27b25a05e604b4c3d4d86aea95d06d2d7d94e7c939ae914f1e909d5732c2b130",
+      "bytes": 16351,
+      "sha256": "d858e82c54e436197e99432fcc85f904f6f9a70f269277434fb18ec17cf2e741",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/05_case1_visual/data/85+ston+86/drift_sensitivity_20260910_125356.csv",
-      "bytes": 813566,
-      "sha256": "36e15116a1e226bdb60da1576cca717270e9790f09a1eb277c5492f27d27cbdc",
+      "bytes": 809158,
+      "sha256": "f6d69effb4a44aff5812f79c4180795214cd39d47fe4c631be73329a56e72d01",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/05_case1_visual/data/85+ston+86/drift_threshold_sweep.csv",
-      "bytes": 25966,
-      "sha256": "ac12aa41600d14550bd21349687c08253bf694c62046ba11207ca32595c66374",
+      "bytes": 25725,
+      "sha256": "e6ac93070c78ce5fb61538b36d061f0b049a572643402c4cbd222b82b2389d3f",
       "role": "request-level persistence summaries"
     },
     {
@@ -1118,38 +1118,38 @@
     },
     {
       "path": "chapters/05_case2_control/data/full_track_results/run_summary.csv",
-      "bytes": 68687,
-      "sha256": "fb0844213a973fb965a820fed91fb832684939f12db52f0b21e4a60b2e4e39d0",
+      "bytes": 68626,
+      "sha256": "9153f2fc8fc2f64a3ee220e3f894b87b0aafe22a6c070ff1324a523419851ccc",
       "role": "run-level AI/control inputs"
     },
     {
       "path": "chapters/05_case2_control/data/full_track_results/processing_status.csv",
-      "bytes": 2248,
-      "sha256": "b6992457c188587da51551e30fb3d6ae4e22ccf21b617403256dad10526ed4df",
+      "bytes": 2187,
+      "sha256": "6408b74e2ab1afd7be5a00dbba435f9dabba7407b0075fe1544536c14d86adea",
       "role": "run-level AI/control inputs"
     },
     {
       "path": "chapters/05_case2_control/data/full_track_results/analysis_protocol.json",
-      "bytes": 691,
-      "sha256": "6c9c4b2bb5cbae3b5f7c89289fe7acbf55ff7c41a19e30c98d93e0577f767ce6",
+      "bytes": 674,
+      "sha256": "6ce0adcfa9c4e21b9a64fa70d80257adb76796467aba7b61feed023eb6974726",
       "role": "run-level AI/control inputs"
     },
     {
       "path": "chapters/05_case2_control/data/comparison/included_run_summary.csv",
-      "bytes": 68573,
-      "sha256": "0f025d29063b7e4aaaf7617726e9455b3a045806d6d3101c3c5f4f449dec5cd6",
+      "bytes": 68512,
+      "sha256": "34203d26c72742fb00cb56a8a2c8ad7573e87aa0203d4abeb6511e1793163616",
       "role": "processed AI/control comparison"
     },
     {
       "path": "chapters/05_case2_control/data/comparison/group_statistics.csv",
-      "bytes": 62220,
-      "sha256": "790031223631d1c76e50ef6cf30ad0524741fc378a306793b9f5f766bb5d41fd",
+      "bytes": 61849,
+      "sha256": "5a7d1c0d38d3f9a4078da86621eb9af77d9f0e26673e4befb67b173e3d110303",
       "role": "processed AI/control comparison"
     },
     {
       "path": "chapters/05_case2_control/data/comparison/ai_assisted_differences.csv",
-      "bytes": 36468,
-      "sha256": "55561e44d860dca663924294d9db78a26480f0ccdb1b0c68888affb469ee82a6",
+      "bytes": 36282,
+      "sha256": "fd6d6ea53433dbeab16b4fe7ba89008cfd987a4db5aa9b9bbd00ccbb64e9c5d3",
       "role": "processed AI/control comparison"
     },
     {
@@ -1160,14 +1160,14 @@
     },
     {
       "path": "chapters/05_case1_visual/timing/stage_summary.csv",
-      "bytes": 3358,
-      "sha256": "957fa1abe04255d9cc873860ebc1fa0ba1cb3f7d00d4868d206eea53322892eb",
+      "bytes": 3339,
+      "sha256": "c57931106f76eab16b43be0c1aeac57314f1e0fa033fe65be045df81ee02758d",
       "role": "processed visual timing"
     },
     {
       "path": "chapters/05_case1_visual/timing/selected_rows.csv",
-      "bytes": 615816,
-      "sha256": "0e6dc898f198a7e58d4cc5a2d9939a400db8410d6a66ba4b2917d4f3bfa38b9a",
+      "bytes": 614448,
+      "sha256": "4b367a64b1980b1cbe88b06e071699f1e550e5001c799702f17874f863ec7417",
       "role": "processed visual timing"
     },
     {
@@ -1190,26 +1190,26 @@
     },
     {
       "path": "chapters/05_case1_visual/data/95+ston+86/drift_threshold_sweep.csv",
-      "bytes": 26050,
-      "sha256": "6cac60f3f19b4be9ff5b0bcec4bdda3aeaf5c3e7c3657bec934f5d46239384c3",
+      "bytes": 25809,
+      "sha256": "e995bb1a30cf945f52d1a051e54008787a12751f76003f0d22d28fac9ba3f990",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/05_case1_visual/data/95+ston+86/drift_sensitivity_20260910_125753.csv",
-      "bytes": 645898,
-      "sha256": "472a3616a4f208cab8d45b46d4b44976195f838edddf85803ea79b4492210978",
+      "bytes": 642420,
+      "sha256": "3ff29400575b41bd0a39d0363f6bbb81d65b74a1b781af12bd4bfd6e21e4103a",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/05_case1_visual/data/90+ston+86/drift_threshold_sweep.csv",
-      "bytes": 26105,
-      "sha256": "4139aa9484185ae88289dc946a8b8f6e62b12759aa8e17ab44b3599299e133b3",
+      "bytes": 25864,
+      "sha256": "915a618d80bf036046389afd4de19186c3d68aa6f8d95379512464b6c81bea69",
       "role": "request-level persistence summaries"
     },
     {
       "path": "chapters/05_case1_visual/data/90+ston+86/drift_sensitivity_20260907_142511.csv",
-      "bytes": 677171,
-      "sha256": "ecf109089b4a3d48b3c1c23a22bcf75c91089abc65b726c65f3408a97f546d1d",
+      "bytes": 673498,
+      "sha256": "f5a9cd4a50a4d291341291c6c181dc25802d3f2174235c6b49d998522637a6bd",
       "role": "request-level persistence summaries"
     },
     {
@@ -1220,8 +1220,8 @@
     },
     {
       "path": "chapters/05_case2_control/source_scripts/compare_ai_assisted_full_track.py",
-      "bytes": 14561,
-      "sha256": "0b4d1c2d06e481c3369b64528daa540a792e47bf185082471655b7cc8a7b1ee5",
+      "bytes": 14805,
+      "sha256": "078ba63af2b61d686d3cfde723148aa0db2868aa8e7bb565835322b0f668dbde",
       "role": "AI/control processing source"
     },
     {
@@ -1250,32 +1250,32 @@
     },
     {
       "path": "chapters/04_aipush/data/spatial_repeatability_summary.csv",
-      "bytes": 9272,
-      "sha256": "112a18f4b427da3d5a023f9f738d9501063b9b23ae487548d4d7113322715097",
+      "bytes": 9171,
+      "sha256": "866eff78061cb587a5a3d5525a6d7fbf5cd305940cb54336221e436eba35cdb5",
       "role": "processed AI condition results"
     },
     {
       "path": "chapters/04_aipush/data/silverstone_ae86_95_100_profiles.csv",
-      "bytes": 303101,
-      "sha256": "7537d63db219c48b21f4265e929840855b6c8cad58fb452a74c161dcdcbc8b3e",
+      "bytes": 298100,
+      "sha256": "d4454c5c6c437914f63f538e43b772ec37bdca0990a3a9a71b616403118e3242",
       "role": "processed AI condition results"
     },
     {
       "path": "chapters/04_aipush/data/selected_run_metrics.csv",
-      "bytes": 331376,
-      "sha256": "f644dafb54e92b24bc04ea27cef8a9fd19b9318f2523f81b79c5d288331da07e",
+      "bytes": 329675,
+      "sha256": "4d74f075d5bf538c9b79e7e6cd62177f261ca18bd89e3effeabbd78e66fa7ee4",
       "role": "processed AI condition results"
     },
     {
       "path": "chapters/04_aipush/data/selected_condition_metrics.csv",
-      "bytes": 116191,
-      "sha256": "4af6b97002c007cfd2ba5c50712c400d1fc22929ac2096d5eeeafd73ec24a081",
+      "bytes": 115850,
+      "sha256": "54b887c6118c3b54775569ff74794759d9e9b23d0aee929fb39dab69c8bb8fcf",
       "role": "processed AI condition results"
     },
     {
       "path": "chapters/04_aipush/data/pid_qc_summary.csv",
-      "bytes": 140,
-      "sha256": "cfb24572e3703af79306836a02ff18bad5e3e4c747ca1c0a9ec1ba11d19c2e83",
+      "bytes": 135,
+      "sha256": "4e32db1ff106e0a404bf0498d8ec18cd92456afad86403fce95ad4d192918b22",
       "role": "processed AI condition results"
     },
     {
@@ -1286,8 +1286,8 @@
     },
     {
       "path": "chapters/04_aipush/data/condition_overview.csv",
-      "bytes": 6852,
-      "sha256": "ef0d3ff770fa62bf63a0b62aebdf28321443ade10130045ac75ce1f1ec99e375",
+      "bytes": 6831,
+      "sha256": "04672962fedaef589a1a1c7caaff323528ec7bac42f2b74e237fd79feab1b100",
       "role": "processed AI condition results"
     },
     {
@@ -1310,14 +1310,14 @@
     },
     {
       "path": "reproduce.py",
-      "bytes": 3833,
-      "sha256": "bedd04279e53fceb6dc9f22ea567d98a77813db997fcf14584284ef6c1f69d85",
+      "bytes": 3933,
+      "sha256": "97795c2a5c43971ec1caaa14c42ac3555e9a9704889ac814cfc75662b5992b67",
       "role": "release documentation or portable tooling"
     },
     {
       "path": "README.md",
-      "bytes": 7054,
-      "sha256": "a0bcfbc52e5fff7ff6d4f716c4b71349d9d29d5e69496ae50c7defa5a9648b24",
+      "bytes": 6913,
+      "sha256": "ba91ef0bf82b0c25dcfc905a76052989b8a4061c16ae19ecb141017c797b56b2",
       "role": "release documentation or portable tooling"
     },
     {
@@ -1334,8 +1334,8 @@
     },
     {
       "path": "chapters/04_aipush/data/channel_coverage.csv",
-      "bytes": 5780,
-      "sha256": "7d4322771ac2801fc0870c13f4c9865d59cc4211b2a733b984910c2598e4436a",
+      "bytes": 5682,
+      "sha256": "4c24d7c30b4a17bd605d87f5173039e0201486eb31ace740e616b8f90e34828f",
       "role": "processed AI condition results"
     },
     {
@@ -1346,14 +1346,14 @@
     },
     {
       "path": "chapters/04_reproduction/data/data_audit.csv",
-      "bytes": 2016,
-      "sha256": "d27de8b5195debd6d6fa5379e15aece3cdda610fd3c73636c5e515773fa58272",
+      "bytes": 1995,
+      "sha256": "29b00fa55cd9d03b89824fb4ea7a1df14478ed052faff384463063fc845e2ed0",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/exact_lambda_intervals.csv",
-      "bytes": 371978,
-      "sha256": "14028125dee8a6e25496fd80e6a1afc1423143f1461b8e1a0d7ce519fe74255c",
+      "bytes": 367261,
+      "sha256": "0d1779941189008b74fe7068ed8f8693a782f3d51d4339837ee9f345fa1b23e8",
       "role": "processed reproduction results"
     },
     {
@@ -1388,74 +1388,74 @@
     },
     {
       "path": "chapters/04_reproduction/data/within_horizon_correlations.csv",
-      "bytes": 48148,
-      "sha256": "b16f27c893e7e0eb99fbcc7eafe7ef4defc03a21d135cf00d667c782bd866096",
+      "bytes": 47547,
+      "sha256": "533db0937f45ad929d9e0c275491a77b17fc59a50979d7c93d1e097a206ba42b",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/raw_curves.csv",
-      "bytes": 5485504,
-      "sha256": "e581828db41ab2b5778af4e32b031efbcc5dcd2c33bc9bb1922ac07972365701",
+      "bytes": 5471503,
+      "sha256": "63f77d9aee8b8ba499670c723720c5548c06cab09573abad03625dd7f0c1c496",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/paper_representative_values.csv",
-      "bytes": 5119,
-      "sha256": "34bc95c36adad830073b08dab1005e6260a5fbf9fc9ed571285949cb49ffcb9c",
+      "bytes": 5106,
+      "sha256": "d2e8bc79340307ebc064f7e42a862975ea0f83d5d0bde69dac46c085d2571e1f",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/paper_preference_values.csv",
-      "bytes": 3324,
-      "sha256": "0b7076de611659d224a166fe1072df11a07391cde0c4594950d175a525b33474",
+      "bytes": 3299,
+      "sha256": "1cc47bd2e0071f64a4a5b4c1c85522d018bacbd42780814206ac2f4eef6cd0cc",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/normalized_curves.csv",
-      "bytes": 6363301,
-      "sha256": "f0d16258fa5841b3be112f1e93d12e272413a47ded85ae05c0eec3834acce7c1",
+      "bytes": 6335300,
+      "sha256": "2dd257c9620e79ccada988f60f4613431582db0d4f24fed4059db85480a952ba",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/normalization_sensitivity.csv",
-      "bytes": 233335,
-      "sha256": "f5c0dd964ddeb30377425d0e3b68edc6bf1ea0002052fe4f9ba28626075737e8",
+      "bytes": 229878,
+      "sha256": "b4c1471e8db5e03ca03d347780e4c769db68f2d5bf67ed32b86e905317706cbf",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/normalization_anchors.csv",
-      "bytes": 29996,
-      "sha256": "a3ad5832ef363dbb03b5c65704ad0b30a62dd27b0b9c3fddcf821159d1c96a02",
+      "bytes": 29715,
+      "sha256": "c4fa250efbe520ad288b63e166a5a0e06a9c74765008eab115d1adbbcf61bb1f",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/marginal_errors.csv",
-      "bytes": 4074961,
-      "sha256": "9ad48c2e9a170d2eb1d84d362ac4f7ac49081200c996376e7eaf69b7e89222cd",
+      "bytes": 4018360,
+      "sha256": "1465fe1bb6690ce6cc355db9376840b81e83f9297f8e1817c2097d389fec5d5d",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/lambda_scan.csv",
-      "bytes": 16270004,
-      "sha256": "1754024b0db5a36d10c1c5e8ced25c9e6297d159a2ed1f55206cc3244f170b1b",
+      "bytes": 16160243,
+      "sha256": "c55818c28c4f2fa220c635124a55601d9eb5a8e0f632e61134468b64462027ca",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/lambda_overview_validation.json",
-      "bytes": 5109,
-      "sha256": "f13ba7dbac71c63bfcedb2437af09ce4a2e3eb25b38dda0c58bc4ee3d4b603e0",
+      "bytes": 4931,
+      "sha256": "9d3a4bd3117cb36fe98b9c37ce8441a3c467b605eb83997a408e9379844fa0d0",
       "role": "lambda figure validation input"
     },
     {
       "path": "chapters/04_reproduction/data/group_weight_sensitivity.csv",
-      "bytes": 578518,
-      "sha256": "8c75c29f579286cc23fd5e7efbbe0dc4ff940cb8b2d651b3038d191f09e5d507",
+      "bytes": 568717,
+      "sha256": "7f0f802f20fc4b5556b01643f0c3bda7253d930cb064e93c8671f6254197689d",
       "role": "processed reproduction results"
     },
     {
       "path": "chapters/04_reproduction/data/exclusion_reconciliation.csv",
-      "bytes": 1739,
-      "sha256": "af27cfb9a4c010cc41ee369c3d6688bc352e3da6ab07f65c554864799ced0cff",
+      "bytes": 1708,
+      "sha256": "84bb054843ad1d1c3ae49bb6d4261eacaea7d8ec2853ca2c5cd7507a4391bb8b",
       "role": "processed reproduction results"
     },
     {
@@ -1466,8 +1466,8 @@
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLSimulator.cpp",
-      "bytes": 814,
-      "sha256": "c2c8a2f8f73ea2ce3ed7dc0cb14cc5b1bdc096532f8e2986502b69deaaf7c657",
+      "bytes": 763,
+      "sha256": "78209ae8eb9463bba24af26a1169e80833d6af9e6546add90fd5af9904134978",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
@@ -1484,230 +1484,230 @@
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DIContext.h",
-      "bytes": 680,
-      "sha256": "9738ed3e8aaeddcba176a15868eace4e0d839767fb7ded89345c07eef8c23a93",
+      "bytes": 651,
+      "sha256": "b41f8dd61af3afe9a7de6fdc303366ee996c4ec8ddab1788f0ee9e1d0076240a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DIContext.cpp",
-      "bytes": 3027,
-      "sha256": "c704467a2fab0028ac50e6c567f127dacb6761fa228ebb246ba1c22030174d1d",
+      "bytes": 2881,
+      "sha256": "8aaa8fa489a7409963dc7c4c08fc2a54cfb71a563a86481951cd9a654effa638",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DICommon.h",
-      "bytes": 679,
-      "sha256": "8b786fa3f9ee2b2855f6996c234a9594c01f54afa21eff4fca0df65881f605de",
+      "bytes": 646,
+      "sha256": "78806a2c035e67da9891cbf91ac4c6fb6a18309d4f5de460313a0456203a0a4c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DICarController.h",
-      "bytes": 2064,
-      "sha256": "34698c02b5b7b5d43846a2e759a0328900f11c23cde7367b1eb791f2f541d550",
+      "bytes": 1979,
+      "sha256": "ec5a9c1757b3cdc29a467829187f8a043ff04c8beafd8feb6cb2879c9f38268a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DICarController.cpp",
-      "bytes": 7735,
-      "sha256": "93a10b75c912dda82317cd945484704c4e7accc0ccf45b9bae3052781f6d7c2d",
+      "bytes": 7433,
+      "sha256": "b6ccce4ea908b55602b17e8ba4f5ce695e87485c07191febe370bc7a593e5817",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Audio/FmodContext.h",
-      "bytes": 976,
-      "sha256": "d9cafcdcf15ac081814cabcb6087d23aa1840474d8904fba089a3658da6b2cd7",
+      "bytes": 942,
+      "sha256": "3ad7d6bbc39a398e7d19603ba0d972a5e0fbdfcc860850db19492080b28b8457",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Audio/FmodContext.cpp",
-      "bytes": 6153,
-      "sha256": "983676686fb4c42dd3c1bc42de928e2137110c13e0b5103ee8390f670c7e533c",
+      "bytes": 5881,
+      "sha256": "3fa9f0094dfcdb8082c7f6b51f63c2e389b655f6119d4d4f9d1f6ed239c3de79",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DIDevice.cpp",
-      "bytes": 6411,
-      "sha256": "7a8859f833a2965a5446d699f1e67000676591b722417ec75e197e94f748cc9a",
+      "bytes": 6106,
+      "sha256": "12605c43b5fb37126b65b2ecf8aa842df31d48fdf5864a386ac72479b535f79f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Audio/FmodAudioRenderer.h",
-      "bytes": 702,
-      "sha256": "e035c6194ae6113cec2a3f5ed0aa7981d19d71fcd66ace592549cc988ea5fc3e",
+      "bytes": 667,
+      "sha256": "3175bd51fe33f825c14483b1dfe1361abd06b7b82afb178d90ec6acb8adff06c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PlaygrounD.vcxproj.user",
-      "bytes": 225,
-      "sha256": "a0c24e8908c9bcc5eb33cdd38762da3a86013fe87f0c681238ec4bcee56d15e1",
+      "bytes": 220,
+      "sha256": "27b3f5d0019f0b79850184e0c27a7384bf8b1335bb9e4aa2e2d414a341e6209a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PlaygrounD.vcxproj.filters",
-      "bytes": 4892,
-      "sha256": "ab2fcc99d74cceffe4def89e93e73fe48a10ae7eea1fa8c6b8bd6b00bf69ef81",
+      "bytes": 4749,
+      "sha256": "45cc8b0536c1730d0ff8364b8d3ca738c75488121958728900adc69cd524ed2a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PlaygrounD.vcxproj",
-      "bytes": 7357,
-      "sha256": "b22302d0d6c07d69b383e284f39682464df87b00942bcc2e6cb2563de53bcd27",
+      "bytes": 7215,
+      "sha256": "cda285079665a3703aef9e4d745768d1fb73876b2d2b795a4a9494b64dbcfdba",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PlaygrounD.h",
-      "bytes": 6291,
-      "sha256": "135014997164311a40def646f6e383b82b576cc3e050432a6567c7af6686ae72",
+      "bytes": 6036,
+      "sha256": "21752bf3c93c99fbdb8a2b2f913f76646255d320a9660217d72a795146a7ac88",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Window.cpp",
-      "bytes": 4130,
-      "sha256": "1f7a4eae3b95c22647423d90318576824b9c00a2088ad03feff36cb248191d77",
+      "bytes": 3932,
+      "sha256": "c843330ebee04f19a883b01c3b34f19bf0f5ba08a1029d64a521f27ff085fffe",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Tick.cpp",
-      "bytes": 12557,
-      "sha256": "d03dc7aea1b9299be8971ce5f3c41164c9017854724908660203d6d151db61d6",
+      "bytes": 12172,
+      "sha256": "d8e0cfb869d1eae6abb10a1c74b0cf06884246c380914e1f3233eda7af5c3351",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Render.cpp",
-      "bytes": 2584,
-      "sha256": "de18e42bde2c4a5e165af50f82063e71935afa1002245c90856975f9e4472988",
+      "bytes": 2451,
+      "sha256": "a56fe392dbfa7f2dbb655923677e96b16a01eac608b03d6192d56a76decec336",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Audio/FmodAudioRenderer.cpp",
-      "bytes": 6704,
-      "sha256": "7ce9835fd70289ecc39e77caffe6f7d1b1f9ffa624ec2fbb1a8e9ebea0830e89",
+      "bytes": 6451,
+      "sha256": "a91b993f81e232e7df79f1c805bc8a95dd28a79e5eee41ac5648d85502b0b746",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/DIDevice.h",
-      "bytes": 1059,
-      "sha256": "92ceb16ee6663c1524036e3d7d79d99bc13e929821ffb97ea69bc3327cee6132",
+      "bytes": 1015,
+      "sha256": "8cb37a6d6a57d0437297cbddcc21fd43f7dea1d287de8bb1431902b14aa9a12e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/IGameController.h",
-      "bytes": 286,
-      "sha256": "f79a12b981606f613b7746b67a8e98a15d49b89703d7cd8e0f197a3de5233792",
+      "bytes": 266,
+      "sha256": "c237ff1488b87f61c1931c7476448c870d4687b01f8087588567ca9e173169b4",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/InputVariable.cpp",
-      "bytes": 658,
-      "sha256": "e7a5b49672e074a170e7e369d3a803d32d67cc85526361902c9d8aef90d6ada6",
+      "bytes": 618,
+      "sha256": "e88107a5de2cac74f0c8d40fa8aeec949de099ae770297dc1de58b7a61839149",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLPrimitive.cpp",
-      "bytes": 3216,
-      "sha256": "0070edd49fee4478d428cb8c941553ff7ebf87235a02baa3b15016f52474e88a",
+      "bytes": 3113,
+      "sha256": "a579e2b682947256b10f64399723e1bf655551c2826bfbb4ff3994c3107f3efc",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLFont.h",
-      "bytes": 579,
-      "sha256": "ed81f97590c49839b115ae7018989199961075404ab2c22a1cced17b458d2918",
+      "bytes": 549,
+      "sha256": "59b581a1db18574421eb3c692e92bfb83a2a89a6bb8b25c962fb118745c8ee23",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLFont.cpp",
-      "bytes": 2350,
-      "sha256": "f9f451f169142a9f0567fb8e9b701751c7cfeca890ad404178825c1a139c425f",
+      "bytes": 2240,
+      "sha256": "c9c52d388af12d8288c530c0dfd3fbda86cad974e7d569453448e16d6ce2ff13",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLCore.h",
-      "bytes": 1115,
-      "sha256": "402a4ae148e91760f73fee27157a96df33b6d085d1b93340ba6979250443c80f",
+      "bytes": 1072,
+      "sha256": "227f7207cbf894b00456d98dfc922e70f559703cd2d104f8e7ac141938f35e0f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLCore.cpp",
-      "bytes": 311,
-      "sha256": "9af1114b7fd2d0e4b13368f8325999bbcdae277aecf0b0140d6a1fe26a4ded24",
+      "bytes": 294,
+      "sha256": "03af769be415f902836517c97074781a6f9a320d41fd358fdafdc01596a3b9c5",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLChart.h",
-      "bytes": 446,
-      "sha256": "6fd61d543eb6df296719abdef4dd4e6bcff6f4d22805d6e822b54d91aa7ad3f3",
+      "bytes": 424,
+      "sha256": "690d8336019b2592f635ed4a59842c78238d4ddb67651fda6c3ab1aadd7eef54",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLChart.cpp",
-      "bytes": 1186,
-      "sha256": "29f205aeac0704ae739cebd0d5eb892786eca392640a65d0ec10de9a7d3ee1fc",
+      "bytes": 1134,
+      "sha256": "255ce3d86d8468a98a9800e790da89eea0c6ae9653436a76c20815476615a847",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLCar.h",
-      "bytes": 392,
-      "sha256": "a8191720db77cd4e65b621fc4702d529946d5bfbbfce3c3a8a3e780e1bd80009",
+      "bytes": 367,
+      "sha256": "b29c38b7f5ebc6a401bf1338a2b95273373fa1e877611f7e60dfa013559716c0",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/GLCar.cpp",
-      "bytes": 5048,
-      "sha256": "aae7d48f9b8757c4bd8d08c45ab0fbd00f554dc8dd6858dfb9a7cdc991520518",
+      "bytes": 4811,
+      "sha256": "045c1e50dfa53a80d253906ab8e22d08599e62f6e7d50bd802fb8d2af91e642f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/DefaultFont.h",
-      "bytes": 2742,
-      "sha256": "718160352cd63138e75f6a44caf588e132c300da933e70d4cf8b395331ef06da",
+      "bytes": 2636,
+      "sha256": "281e68530fac9aed504824b50a1650dfad8d7210d9dab5c0a3dab2035d103aa0",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Renderer/ChartSurface.h",
-      "bytes": 5080,
-      "sha256": "408481bfca065eaa6a0cec24381e1910437a7ae9dd4ad1d4f533ecc48f5fb674",
+      "bytes": 4882,
+      "sha256": "4995675f24dcf985f9a5beda00bfca0af38df53f789eb7303b2b8e05eb31f5bb",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Nuklear/style.h",
-      "bytes": 7994,
-      "sha256": "7a582b884c34f75b17741e4aa01f3689d5d3f526178ac7ef752b9f176866cc4d",
+      "bytes": 7864,
+      "sha256": "ce3084af227df828e77817fd1802569b06e942528ba829fc8e173a634d281d68",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Nuklear/nuklear.h",
-      "bytes": 1192570,
-      "sha256": "691675f03a8c5d7344d76a54e22228dfdda0ffa39d0200725bd334742a0416dd",
+      "bytes": 1162557,
+      "sha256": "285d555da71267d75c13a68bc95ca2f2911802c7299fddcae8584ffb83d7b806",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Nuklear/nuklear_sdl_gl2.h",
-      "bytes": 13267,
-      "sha256": "24d47153647a34499ab7067f8bdd1d2f7c23d93273f29fb0667efe31268f4bd2",
+      "bytes": 12922,
+      "sha256": "95a47691146edd7911d229c258e79d6a969811a95cb6449ce12e7bd011bd7f8e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/KeyboardCarController.h",
-      "bytes": 1464,
-      "sha256": "fef5fea6cff237a4676c8e9ef99f75d25c8ff11298b1bfe7f18e6da50718e094",
+      "bytes": 1410,
+      "sha256": "79e72dab673bd20c12e800948fb53b188dc3a295d4e7b6c89cdf045815a70372",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/KeyboardCarController.cpp",
-      "bytes": 4489,
-      "sha256": "c374da95fd13b11e65f55aeac9e1ea8df8a9fe1ad0e4b11ac27f574dd6525470",
+      "bytes": 4306,
+      "sha256": "ad38fb3e8360b105ffb57a738b51b2c3659526a182bf5ff381f565b1e0a6cb49",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/Input/InputVariable.h",
-      "bytes": 451,
-      "sha256": "ad637f60d6407f5ee4d9d0e0fa5e6ab2c14370bffbaea30787496fc2863b79a7",
+      "bytes": 426,
+      "sha256": "a073885482e36e7b736721c41dafdf477e0b9189a46deb719e6155dd0d9e9b9f",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Nuk.cpp",
-      "bytes": 9107,
-      "sha256": "b6ef53b43bb0cf67bc6d97f3ea2fcbd59cf0936935578d83e7ffddfe1b962b96",
+      "bytes": 8793,
+      "sha256": "a49755b0d87802585cce14678f65dd5a93ae760e1a2d644ef94c67be1d82790e",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
@@ -1718,20 +1718,20 @@
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Init.cpp",
-      "bytes": 6334,
-      "sha256": "5f0486b00b5aa992ad3ddcf1ddf15be09344f89350a2583335921b43a6779979",
+      "bytes": 6058,
+      "sha256": "b7c2a9bc5ffe35b21ea549b5618b959973bb29006dab5e0b56fa89e1ddddc17a",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Debug.cpp",
-      "bytes": 11386,
-      "sha256": "de7897a7df2ede3309864a88219ddb7387183308b78fbe13c0ed76bf2cba7da4",
+      "bytes": 11040,
+      "sha256": "4447baa6d9bb226038f76cc317e979cce4c2a452b7e87290d18d1cfd73976e9c",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "docs/tested_environment.json",
-      "bytes": 419,
-      "sha256": "cd50280bf57e817e9913995aca8d3c762dcc642b777f4be8115989ec55659163",
+      "bytes": 407,
+      "sha256": "8b70484fb4e721a45b601095b5320d7e5c0310684041f2df850022486f9fc028",
       "role": "release documentation or portable tooling"
     },
     {
@@ -1754,8 +1754,8 @@
     },
     {
       "path": "docs/data_schemas.json",
-      "bytes": 37582,
-      "sha256": "c49f73d618e6cd5304b768464f7a10ad72fae88b334bf4924a8599c5904468b3",
+      "bytes": 36154,
+      "sha256": "3e1cb3440e16342d81406a6c231649d2cf0ff28e96d2171bba27a26efe6a93ff",
       "role": "release documentation or portable tooling"
     },
     {
@@ -1778,32 +1778,32 @@
     },
     {
       "path": "chapters/05_case3_human/data/run_summary.csv",
-      "bytes": 138983,
-      "sha256": "f7003ea66feaa258c5d9c03c198bdfcc17ef05397dd62c0d22d3fa42f45cae87",
+      "bytes": 138952,
+      "sha256": "1e1601fe205e43bc61b0dde5adf0eb466c8df3978d7a53387cd4998ba8b80e2e",
       "role": "release documentation or portable tooling"
     },
     {
       "path": "chapters/05_case2_control/timing/stage_summary.csv",
-      "bytes": 2242,
-      "sha256": "58e2b388a6f903ceb2d6fa0e8cd3c4351a6a97b4819cee107683dbba5859e9a5",
+      "bytes": 2230,
+      "sha256": "39619fcc3fd09d0212ae8bc766c6203a9188d9ce958875bb1c469ddd5f046aa4",
       "role": "processed control timing"
     },
     {
       "path": "chapters/05_case2_control/timing/selected_steady_rows.csv",
-      "bytes": 395107,
-      "sha256": "0d8001f59d32913dd92aff4d12218770f538ab39fabc8932d6eed255ad2f1149",
+      "bytes": 394510,
+      "sha256": "bf463d19cedf3241a72b401eafb7da8610fcb9c19ed876d91deb8f2f74cd8525",
       "role": "processed control timing"
     },
     {
       "path": "chapters/05_case2_control/timing/quarter_summary.csv",
-      "bytes": 537,
-      "sha256": "ac3e04326c4b96368ef3551ab7f30ab98f871028d8ca475432a882473ee01b3f",
+      "bytes": 532,
+      "sha256": "80d8fb6b7c66e1d035bd6e649a2f5e505053cb84a544da596fd0ab8327e70f8b",
       "role": "processed control timing"
     },
     {
       "path": "chapters/05_case2_control/timing/deadline_misses.csv",
-      "bytes": 12389,
-      "sha256": "3583693fa6880e9398add232d1ad08753b59c157e31f655475eabf63c51228ae",
+      "bytes": 12371,
+      "sha256": "d75733553ab960c50288cf46c432bd94b294c521bac350886fc678bdc5dac880",
       "role": "processed control timing"
     },
     {
@@ -1844,32 +1844,32 @@
     },
     {
       "path": "docs/vpcl_merge_verification.json",
-      "bytes": 38845,
-      "sha256": "daebdf739ac4479babb061c90b3b1a5a8c805f23e114705b112f0156723e02ed",
+      "bytes": 38013,
+      "sha256": "220a0142418c9ab2540ad5e1b8ddb754887f1b067344f235d420709cb7df6f28",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/ScoringSystem.cpp",
-      "bytes": 44479,
-      "sha256": "e421c4710b9bd9d39567535241d56c43f9a4ff8cf0151475b887ab349d1f898c",
+      "bytes": 43304,
+      "sha256": "e5af2f48ca25ed6a73d09c408c177c4532883ef737d67001873584edd9ab33a6",
       "role": "runtime snapshot; license/version review pending"
     },
     {
       "path": "platform/model/exp2_case_study2.py",
-      "bytes": 67414,
-      "sha256": "b15666359bbb0ca8c35d2873e45b9988f8e0548a41f1cb12e54c1bd659aaf103",
+      "bytes": 65694,
+      "sha256": "a24844d875e45ce1c056be368fc7c7dca139fc0809a4605f94f254a543f08b9b",
       "role": "runtime snapshot; license/version review pending"
     },
     {
       "path": "platform/model/exp2_case_study1.py",
-      "bytes": 34700,
-      "sha256": "3c2444c4323e7a896b97804f94af3a9a97665cd4f8eb68f0e901bd8318f95a89",
+      "bytes": 33742,
+      "sha256": "9367add3244592ef835f17c84a129830a9b2c9cafaa7d644b869a64fcb702757",
       "role": "runtime snapshot; license/version review pending"
     },
     {
       "path": "platform/model/exp1.py",
-      "bytes": 36400,
-      "sha256": "123a0f8e9536928838cfd6bafb8c43fdc5beea5cdaa17651e832a92e0789c190",
+      "bytes": 35608,
+      "sha256": "a457eeb5f51efccb9c1341a981006d85867715fda7ea7f6c234f81be8fb1cb65",
       "role": "runtime snapshot; license/version review pending"
     },
     {
@@ -1880,8 +1880,8 @@
     },
     {
       "path": "platform/model/exp1_ai_validation.py",
-      "bytes": 36162,
-      "sha256": "db9ea37e9721a5d95b7272c6177769f767ef1c2f7655c5b37c2ceb18d26314b1",
+      "bytes": 35632,
+      "sha256": "917d375b829e00ba891b4c1bdd5b4984e50608de33096b2ec6002e8759925991",
       "role": "runtime snapshot; license/version review pending"
     },
     {
@@ -1892,20 +1892,20 @@
     },
     {
       "path": "platform/ac/unbound/Unbound.lua",
-      "bytes": 53822,
-      "sha256": "3a325a392c54e433ba96e067029925c74aa77dd5322daacfaba6f596a7aadd2d",
+      "bytes": 52273,
+      "sha256": "bab2e21f1ce8d7d02b3e1b982428d7aac3e98a8b314b1bbf698ab8d7ca0cc538",
       "role": "external-control script; license review pending"
     },
     {
       "path": "platform/ac/opt_vjoy.py",
-      "bytes": 2902,
-      "sha256": "931fe8a766b43a04c470367a435e314ab3348c7d7fb5eb6459503ebc6187fab8",
+      "bytes": 2833,
+      "sha256": "c090d9b83fd2a21ac6daf3e24146cf05caa9349ecf79a7f38dfaaef86b481756",
       "role": "supporting dependency candidate; recording-version confirmation pending"
     },
     {
       "path": "platform/ac/main_show_paper1_exp2casestudy2.py",
-      "bytes": 72133,
-      "sha256": "00e492ae49eb1121f650eff6c16b806243be271133cc3ee7e008c60540af7d79",
+      "bytes": 70216,
+      "sha256": "ab7383975ea70e4dfe880983e4ed54e4a0e1e10e10e6515354de71012447cd6e",
       "role": "runtime snapshot; recording-version confirmation pending"
     },
     {
@@ -1916,20 +1916,20 @@
     },
     {
       "path": "platform/ac/main_show_paper1_exp1.py",
-      "bytes": 35710,
-      "sha256": "a1142046d873ba73d1269bb0b1375ed1e3da0678e50726acd8a66c33ef7a26b5",
+      "bytes": 34730,
+      "sha256": "38008798fe759fce8e303af3dea1e6a1da0b23f48092ef8b64ac95a07efca84c",
       "role": "runtime snapshot; recording-version confirmation pending"
     },
     {
       "path": "platform/ac/G29_vjoy.py",
-      "bytes": 4128,
-      "sha256": "8fe1d1d42fdfe341baa474ed72836c04e76d0f297d8bbecd32f5622958b45d62",
+      "bytes": 4023,
+      "sha256": "4a9c69d2d5b8d9b447d260569a7981aaf47d38ee6ef5467ab4bad8927ef7be0f",
       "role": "supporting dependency candidate; recording-version confirmation pending"
     },
     {
       "path": "platform/ac/accardata_to_sim.py",
-      "bytes": 9551,
-      "sha256": "6de1ee3b90b155e24922e55c1e7fa81bf90209a8ac782c7cbbb45a5cc55a9bae",
+      "bytes": 9324,
+      "sha256": "96bbcb112c0e7c696d66f99da4e9c863bc566eb3a083dfea5b1a73054606bcc4",
       "role": "supporting dependency candidate; recording-version confirmation pending"
     },
     {
@@ -1940,20 +1940,20 @@
     },
     {
       "path": "docs/legacy_vpcl/README.md",
-      "bytes": 12984,
-      "sha256": "f85bd5e820a418fc5bea021bb3fb78a4d57a79d147c21920fd0bb67de1207112",
+      "bytes": 12523,
+      "sha256": "82d868939db908334bd4329088a6c00a41aae648cf168040cd0480f8a9278329",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "docs/legacy_vpcl/LICENSE",
-      "bytes": 1291,
-      "sha256": "d661285f3a4af2b27c526e408911edca04f5473dd94c4250e2d78cb277bdeab4",
+      "bytes": 1276,
+      "sha256": "de080f4ff11f88af8764e5ac38384e7e36d52f9befdadeb8c32a215d40083678",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {
       "path": "platform/model/projectd-core-develop-src/PlaygrounD/PG_Demo.cpp",
-      "bytes": 3524,
-      "sha256": "545553e433ac047809645c3a820fea501884c78b34ba7f7b0130d32e210b8d60",
+      "bytes": 3405,
+      "sha256": "22fe151d6d92ce4d5a00411ccce1c45b0f3c1ccd3bd249a5347209518ee6c106",
       "role": "VPCL source, runtime interface or merge documentation"
     },
     {

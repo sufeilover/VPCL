@@ -1,3 +1,5 @@
+# Keep unlisted paths byte-exact across checkout and source archives.
+* -text
 *.py text eol=lf
 *.md text eol=lf
 *.json text eol=lf

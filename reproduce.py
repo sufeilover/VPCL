@@ -45,9 +45,10 @@ def main():
         elif task=='case2':
             base=ROOT/'chapters/05_case2_control'
             path=base/'source_scripts/compare_ai_assisted_full_track.py'
+            # A fresh checkout does not retain the preprocessing write order.
             saved=sys.argv[:]
             try:
-                sys.argv=[str(path),'--input-dir',str(base/'data/full_track_results'),'--output-dir',str(dest),'--no-plots']
+                sys.argv=[str(path),'--input-dir',str(base/'data/full_track_results'),'--output-dir',str(dest),'--no-plots','--packaged-snapshot']
                 runpy.run_path(str(path),run_name='__main__')
             finally: sys.argv=saved
         else:

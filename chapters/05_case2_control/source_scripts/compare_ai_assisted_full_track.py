@@ -25,7 +25,7 @@ def source_key(value):
     return str(value).replace('\\', '/').casefold()
 
 
-def read_inputs(folder, allow_partial=False):
+def read_inputs(folder, allow_partial=False, packaged_snapshot=False):
     summary_path = folder / 'run_summary.csv'
     status_path = folder / 'processing_status.csv'
     protocol_path = folder / 'analysis_protocol.json'
@@ -44,7 +44,7 @@ def read_inputs(folder, allow_partial=False):
     if protocol is None:
         warnings.append('No analysis_protocol.json: preprocessing completion is unconfirmed.')
     else:
-        if protocol_path.stat().st_mtime_ns < max(summary_path.stat().st_mtime_ns, status_path.stat().st_mtime_ns):
+        if not packaged_snapshot and protocol_path.stat().st_mtime_ns < max(summary_path.stat().st_mtime_ns, status_path.stat().st_mtime_ns):
             warnings.append('Protocol predates summary/status; preprocessing may still be running.')
         if protocol.get('successful_files') != len(df) or protocol.get('selected_files') != len(status):
             warnings.append('Protocol counts differ from current summary/status; possible incomplete rerun.')
@@ -199,11 +199,13 @@ def main():
     parser.add_argument('--input-dir', type=Path, default=ROOT/'full_track_results')
     parser.add_argument('--output-dir', type=Path, default=ROOT/'ai_assisted_comparison')
     parser.add_argument('--allow-partial', action='store_true')
+    parser.add_argument('--packaged-snapshot', action='store_true',
+                        help='Ignore checkout timestamps for a verified, immutable input snapshot.')
     parser.add_argument('--no-plots', action='store_true')
     args = parser.parse_args()
     if args.input_dir.resolve() == args.output_dir.resolve():
         parser.error('Keep comparison outputs separate from preprocessing inputs.')
-    df, status, protocol, warnings, hashes = read_inputs(args.input_dir, args.allow_partial)
+    df, status, protocol, warnings, hashes = read_inputs(args.input_dir, args.allow_partial, args.packaged_snapshot)
     groups, differences = compare(df)
     output = args.output_dir
     output.mkdir(parents=True, exist_ok=True)
